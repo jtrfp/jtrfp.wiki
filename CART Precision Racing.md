@@ -2,7 +2,7 @@
 
 ## Reference
 
-CART Precision Racing uses the [POD1 file format](Pod1FormatReference.md) to store its data.
+CART Precision Racing uses the [[POD1 file format|Pod 1 Format Reference]] to store its data.
 
 ## More info
 
