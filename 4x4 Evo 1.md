@@ -2,7 +2,7 @@
 
 ## Reference
 
-4x4 Evo uses the [POD2 file format](Pod2FormatReference.md) to store its data.
+4x4 Evo uses the [[POD2 file format|Pod 2 Format Reference]] to store its data.
 
 ## More info
 
