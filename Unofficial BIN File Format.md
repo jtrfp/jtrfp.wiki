@@ -1,4 +1,4 @@
-# BIN File Format v1.1 by Oliver Pieper
+*BIN File Format v1.1 by Oliver Pieper*
 
 *Version*: v1.1
 

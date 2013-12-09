@@ -1,6 +1,4 @@
-# CART Precision Racing Overview
-
-*CART Precision Racing* was released in 1997. It was developed by [Terminal Reality](TerminalReality.md) and published by Microsoft. It is a open-wheel racing simulation game the 1997 PPG CART World Series.
+*CART Precision Racing* was released in 1997. It was developed by [[Terminal Reality]] and published by Microsoft. It is a open-wheel racing simulation game the 1997 PPG CART World Series.
 
 ## Reference
 

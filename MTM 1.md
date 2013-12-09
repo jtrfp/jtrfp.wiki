@@ -1,6 +1,4 @@
-# Monster Truck Madness 1 Overview
-
-*Monster Truck Madness 1* was released in 1996. It was developed by [Terminal Reality](TerminalReality.md) and published by Microsoft. It is a Monster Truck racing game.
+*Monster Truck Madness 1* was released in 1996. It was developed by [[Terminal Reality]] and published by Microsoft. It is a Monster Truck racing game.
 
 ## Reference
 

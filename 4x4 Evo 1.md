@@ -1,6 +1,4 @@
-# 4x4 Evo Overview
-
-*4x4 Evo* was released in 2000. It was developed by [Terminal Reality](TerminalReality.md) and published by Gathering of Developers. It is a truck racing game.
+*4x4 Evo* was released in 2000. It was developed by [[Terminal Reality]] and published by Gathering of Developers. It is a truck racing game.
 
 ## Reference
 

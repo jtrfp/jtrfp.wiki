@@ -1,7 +1,4 @@
-# Reference for the MTM ACT file format
-
-
-*All information here is to my best knowledge, is is not proven by any official reference manual by Microsoft or [Terminal Reality](TerminalReality.md).*
+*All information here is to my best knowledge, is is not proven by any official reference manual by Microsoft or [[Terminal Reality]].*
 
 ACT files are files containing an indexed list of colors. The are used to color [RAW files](RawFormatReference.md), which only contain color indexes instead of real colors. ACT stands for _Adobe Color Table_.
 

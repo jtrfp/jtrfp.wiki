@@ -1,4 +1,4 @@
-# Unofficial POD File Format v1.1 by Oliver Pieper
+*Unofficial POD File Format v1.1 by Oliver Pieper*
 
 *Version*: v1.1
 

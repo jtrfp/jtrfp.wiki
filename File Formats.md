@@ -1,11 +1,9 @@
-# List of file formats used in Terminal Reality Games
-
 ## Usage per game
 
-| Format | [TV](TerminalVelocity.md) | [F3](Fury3.md) | [HB](Hellbender.md) | [MTM](MTM1.md) | [CPR](CartPrecisionRacing.md) | [MTM2](MTM2.md) |
+| Format | [[TV|Terminal Velocity]] | [[F3|Fury 3]] | [[Hellbender]] | [[MTM|MTM 1]] | [[CPR|Cart Precision Racing]] | [MTM2|MTM 2]] |
 |-----|---|---|---|---|---|---|
 | AAI | - | - | - | - | X | X |
-| [ACT](ActFormatReference.md) | X | X | X | X | X | X |
+| [[ACT|Act Format Reference]] | X | X | X | X | X | X |
 | ANI | X | X | X | X | X | X |
 | BIN | X | X | X | X | X | X |
 | BMP | - | - | X | X | X | X |
@@ -24,7 +22,7 @@
 | KLP | - | - | - | - | X | X |
 | LOC | - | - | - | - | - | X |
 | LTE | X | X | X | X | X | X |
-| [LVL](LvlFormatReference.md) | X | X | X | X | X | X |
+| [[LVL|Lvl FormatReference]] | X | X | X | X | X | X |
 | MIC | X | X | - | - | - | - |
 | MIX | X | X | X | X | - | - |
 | MOD | X | X | X | X | X | X |
@@ -40,14 +38,14 @@
 | RA3 | - | - | X | X | - | X |
 | RA4 | - | - | X | X | - | X |
 | RA5 | - | - | X | X | - | X |
-| [RAW](RawFormatReference.md) | X | X | X | X | X | X |
+| [[RAW|Raw Format Reference]] | X | X | X | X | X | X |
 | RGN| - | - | - | - | X | X |
-| [SIT](SitFormatReference.md) | - | - | - | X | X | X |
+| [[SIT|Sit Format Reference]] | - | - | - | X | X | X |
 | TDF | X | X | X | - | - | - |
 | TEX | X | X | X | X | X | X |
 | TXT | X | X | X | X | X | X |
 | TNL | X | X | - | - | - | - |
-| [TRK](TrkFormatReference.md) | - | - | - | X | X | X |
+| [[TRK|Trk Format Reference]] | - | - | - | X | X | X |
 | TRN | - | - | X | - | - | X |
 | TTX | - | - | - | - | X | - |
 | TTY | - | - | X | X | - | X |
@@ -56,12 +54,12 @@
 
 ## Other
 
-[MTM](MTM1.md): POWERBIG.200, POWERBIG.400 and POWERBIG.480
+[[MTM1|MTM 1]]: POWERBIG.200, POWERBIG.400 and POWERBIG.480
 
-[CPR](CartPrecisionRacing.md): THROTTLE.200, THROTTLE.400 and THROTTLE.480
+[[CPR|Cart Precision Racing]: THROTTLE.200, THROTTLE.400 and THROTTLE.480
 
-[MTM2](MTM2.md): POWERBIG.200, POWERBIG.400 and POWERBIG.480
+[[MTM2|MTM 2]]: POWERBIG.200, POWERBIG.400 and POWERBIG.480
 
 ## POD Usage
 
-The used POD file format versions can be found in the [Terminal Reality article](TerminalReality.md).
+The used POD file format versions can be found in the [[Terminal Reality]] article.

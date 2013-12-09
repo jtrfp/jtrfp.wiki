@@ -1,5 +1,3 @@
-# Examples showing how to use jtrfp API
-
 ## #1
 
 Shows how to store all BIN files from a specified POD file to disk.

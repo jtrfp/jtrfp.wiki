@@ -1,7 +1,4 @@
-# Blair Witch Volume 1: Rustin Parr Overview
-
-
-*Blair Witch Volume 1: Rustin Parr* was released in 2000. It was developed by [Terminal Reality](TerminalReality.md) and published by Gathering of Developers. It is a survival horror game. It was based on the [Nocturne](Nocturne.md) engine.
+*Blair Witch Volume 1: Rustin Parr* was released in 2000. It was developed by [[Terminal Reality]] and published by Gathering of Developers. It is a survival horror game. It was based on the [Nocturne](Nocturne.md) engine.
 
 ## Reference
 

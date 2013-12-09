@@ -1,5 +1,3 @@
-# World structured in MTM
-
 In MTM tracks are stored in [POD files](PodFormatReference.md). Each of those POD file usually has internal sub folders like _art_, _data_, _fog_, _levels_, _models_ and _world_. See the [POD file list](PodFileList.md) for more information.
 
 *This document will describe the world structure using the track _Crazy '98_ from _crazy98.pod_ of MTM2.*

@@ -1,12 +1,10 @@
-# Reference for the POD file format version EPD
-
-*All information here is to my best knowledge, is is not proven by any official reference manual by [Terminal Reality](TerminalReality.md).*
+*All information here is to my best knowledge, is is not proven by any official reference manual by [[Terminal Reality]].*
 
 EPD files are simple container files housing other files like textures or models. File extension is _pod_.
 
 ## Used in
 
- * [Fly!](Fly1.md)
+ * [[Fly!|Fly 1]]
 
 ## Description
 

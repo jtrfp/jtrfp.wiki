@@ -1,5 +1,3 @@
-# Lists POD files used in Terminal Reality Games
-
 ## Monster Truck Madness 2
 
  * _cockpit.pod_: truck cockpits

@@ -1,7 +1,4 @@
-# Hellbender Overview
-
-
-*Hellbender* was released in 1996 as a sequel to [Fury 3](Fury3.md). It was developed by [Terminal Reality](TerminalReality.md) and published by Microsoft. It is a science fiction flight simulator.
+*Hellbender* was released in 1996 as a sequel to [Fury 3](Fury3.md). It was developed by [[Terminal Reality]] and published by Microsoft. It is a science fiction flight simulator.
 
 ## Howtos
 

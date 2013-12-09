@@ -1,6 +1,4 @@
-# Fury3 Overview
-
-*Fury3* was released in 1995 as a sequel to [Terminal Velocity](TerminalVelocity.md). It was developed by [Terminal Reality](TerminalReality.md) and published by Microsoft. It is a science fiction flight simulator.
+*Fury3* was released in 1995 as a sequel to [Terminal Velocity](TerminalVelocity.md). It was developed by [[Terminal Reality]] and published by Microsoft. It is a science fiction flight simulator.
 
 ## Howto
 

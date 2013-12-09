@@ -1,6 +1,4 @@
-# 4x4 Evo 2 Overview
-
-*4x4 Evo 2* was released in 2000 as a sequel to [4x4 Evo](4x4Evo1.md). It was developed by [Terminal Reality](TerminalReality.md) and published by Gathering of Developers. It is a truck racing game.
+*4x4 Evo 2* was released in 2000 as a sequel to [4x4 Evo](4x4Evo1.md). It was developed by [[Terminal Reality]] and published by Gathering of Developers. It is a truck racing game.
 
 ## Reference
 

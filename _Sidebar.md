@@ -1,5 +1,6 @@
-#summary Wiki sidebar
+## Navigation
 
+ * [[Home]]
  * [[File Formats]]
    * [[ACT|Act Format Reference]]
    * [[BIN (Pieper)|Unofficial BIN File Format]]

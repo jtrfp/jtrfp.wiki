@@ -1,6 +1,4 @@
-# Terminal Velocity Overview
-
-*Terminal Velocity* was released in 1995. It was developed by [Terminal Reality](TerminalReality.md) and published by 3D Realms. It is a science fiction flight simulator.
+*Terminal Velocity* was released in 1995. It was developed by [[Terminal Reality]] and published by 3D Realms. It is a science fiction flight simulator.
 
 ## Reference
 
