@@ -2,7 +2,7 @@
 
 ## Reference
 
-Fly! uses the [EPD file format](EpdFormatReference.md) to store its data.
+Fly! uses the [[EPD file format|Epd Format Reference]] to store its data.
 
 ## More info
 

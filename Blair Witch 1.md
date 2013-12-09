@@ -1,18 +1,18 @@
-*Blair Witch Volume 1: Rustin Parr* was released in 2000. It was developed by [[Terminal Reality]] and published by Gathering of Developers. It is a survival horror game. It was based on the [Nocturne](Nocturne.md) engine.
+*Blair Witch Volume 1: Rustin Parr* was released in 2000. It was developed by [[Terminal Reality]] and published by Gathering of Developers. It is a survival horror game. It was based on the [[Nocturne]] engine.
 
 ## Reference
 
-Blair Witch Volume 1 uses the [POD2 file format](Pod2FormatReference.md) to store its data.
+Blair Witch Volume 1 uses the [[POD2 file format|Pod 2 Format Reference]] to store its data.
 
 It furthermore uses following file formats within the POD files:
 
- * [ACT](ActFormatReference.md)
+ * [[ACT|Act Format Reference]]
  * BIN
  * CTH
  * DFM
  * FOG
  * GEO
- * [KFM](KfmFormatReference.md)
+ * [[KFM|Kfm Format Reference]]
  * LTE
  * MAP
  * MP3
@@ -20,7 +20,7 @@ It furthermore uses following file formats within the POD files:
  * NDX
  * OPA
  * PTH
- * [RAW](RawFormatReference.md)
+ * [RAW|Raw Format Reference]]
  * SCR
  * SET
  * SFX

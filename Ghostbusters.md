@@ -5,7 +5,7 @@
 
 # Reference
 
-Ghostbusters  uses the [POD5 file format](Pod5FormatReference.md) to store its data.
+Ghostbusters  uses the [[POD5 file format|Pod 5 Format Reference]] to store its data.
 
 # More info
 
