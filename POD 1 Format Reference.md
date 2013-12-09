@@ -4,12 +4,12 @@ POD files are simple container files housing other files like textures or models
 
 ## Used in
 
- * [Terminal Velocity](TerminalVelocity.md)
- * [Fury 3](Fury3.md)
- * [Hellbender](Hellbender.md)
- * [Monster Truck Madness 1](MTM1.md)
- * [CART Precision Racing](CartPrecisionRacing.md)
- * [Monster Truck Madness 2](MTM2.md)
+ * [[Terminal Velocity]]
+ * [[Fury3]]
+ * [[Hellbender]]
+ * [[Monster Truck Madness 1|MTM 1]]
+ * [[CART Precision Racing]]
+ * [[Monster Truck Madness 2|MTM 2]]
 
 ## Description
 
