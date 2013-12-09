@@ -6,7 +6,7 @@ RAW files simply contain a (square) matrix of values or indexes.
 
 ### Textures
 
-Textures in MTM are square with width and height equals `sideLength`. So the RAW file size is `sideLength^2`. As a texture each pixel is assigned a color from an [ACT file](ActFormatReference.md), where `value[i][j]` is an index in the color table.
+Textures in MTM are square with width and height equals `sideLength`. So the RAW file size is `sideLength^2`. As a texture each pixel is assigned a color from an [[ACT file|Act Format Reference]], where `value[i][j]` is an index in the color table.
 
 ### Height maps
 
