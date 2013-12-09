@@ -8,4 +8,4 @@ EPD files are simple container files housing other files like textures or models
 
 ## Description
 
-See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/common/internal/pod/EpdLoader.java) for details.
+See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/EpdLoader.java) for details.
