@@ -2,7 +2,7 @@
 
 ## Reference
 
-Terminal Velocity uses the [[POD1 file format|Pod1FormatReference]] to store its data.
+Terminal Velocity uses the [[POD1 file format|Pod 1 Format Reference]] to store its data.
 
 It furthermore uses following file formats within the POD files:
 
@@ -33,4 +33,4 @@ It furthermore uses following file formats within the POD files:
 ## More info
 
  * [Official game website](http://www.3drealms.com/tv/index.html)
- * [http://en.wikipedia.org/wiki/Terminal_Velocity_(video_game)]
+ * [Wikipedia](http://en.wikipedia.org/wiki/Terminal_Velocity_(video_game))
