@@ -1,9 +1,9 @@
 ## Usage per game
 
-| Format | [[TV|Terminal Velocity]] | [[F3|Fury 3]] | [[Hellbender]] | [[MTM|MTM 1]] | [[CPR|Cart Precision Racing]] | [MTM2|MTM 2]] |
-|-----|---|---|---|---|---|---|
-| AAI | - | - | - | - | X | X |
-| [[ACT|Act Format Reference]] | X | X | X | X | X | X |
+Format | TV | F3 | HB | MTM1 | CPR | MTM2
+----|----|----|----|----|---|----
+AAI | - | - | - | - | X | X
+[[ACT|Act Format Reference]] | X | X | X | X | X | X
 | ANI | X | X | X | X | X | X |
 | BIN | X | X | X | X | X | X |
 | BMP | - | - | X | X | X | X |
@@ -54,11 +54,11 @@
 
 ## Other
 
-[[MTM1|MTM 1]]: POWERBIG.200, POWERBIG.400 and POWERBIG.480
+[[MTM1|Monster Truck Madness 1]]: POWERBIG.200, POWERBIG.400 and POWERBIG.480
 
-[[CPR|Cart Precision Racing]: THROTTLE.200, THROTTLE.400 and THROTTLE.480
+[[CPR|Cart Precision Racing]]: THROTTLE.200, THROTTLE.400 and THROTTLE.480
 
-[[MTM2|MTM 2]]: POWERBIG.200, POWERBIG.400 and POWERBIG.480
+[[MTM2|Monster Truck Madness 2]]: POWERBIG.200, POWERBIG.400 and POWERBIG.480
 
 ## POD Usage
 
