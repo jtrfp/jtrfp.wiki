@@ -24,6 +24,6 @@
    * [[Fury 3]]
    * [[Ghostbusters]]
    * [[Hellbender]]
-   * [[MTM 1]]
-   * [[MTM 2]]
+   * [[MTM 1|Monster Truck Madness 1]]
+   * [[MTM 2|Monster Truck Madness 2]]
    * [[Terminal Velocity]]

@@ -10,7 +10,7 @@ Under *Windows 7* you additionally need to enable compatibility mode for Windows
 
 ## Reference
 
-Fury3 uses the [POD1 file format](Pod1FormatReference.md) to store its data.
+Fury3 uses the [[POD1 file format|Pod 1 Format Reference]] to store its data.
 
 ## More info
 

@@ -2,11 +2,11 @@
 
 ## Reference
 
-Nocturne uses the [POD2 file format](Pod2FormatReference.md) to store its data.
+Nocturne uses the [[POD2 file format|Pod 2 Format Reference]] to store its data.
 
 It furthermore uses following file formats within the POD files:
 
- * [ACT](ActFormatReference.md)
+ * [[ACT|Act Format Reference]]
  * ANI
  * BIN
  * CLO, CL1, CL2, CLR
@@ -14,7 +14,7 @@ It furthermore uses following file formats within the POD files:
  * DFM
  * FOG
  * GEO
- * [KFM](KfmFormatReference.md)
+ * [[KFM|Kfm Format Reference]]
  * LTE
  * LVL
  * MAP
@@ -25,7 +25,7 @@ It furthermore uses following file formats within the POD files:
  * PTH
  * MOV
  * RA0 ... RA5
- * [RAW](RawFormatReference.md)
+ * [[RAW|Raw Format Reference]]
  * SCR
  * SET
  * SFX

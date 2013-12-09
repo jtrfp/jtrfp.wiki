@@ -4,7 +4,7 @@ POD3 files are simple container files housing other files like textures or model
 
 ## Used in
 
- * [Fly! II](Fly2.md)
+ * []Fly! II|Fly 2]]
 
 ## Description
 

@@ -1,4 +1,4 @@
-*Monster Truck Madness 2* was released as a sequel to [[Monster Truck Madness|MTM 1]] in 1998. It was developed by [[Terminal Reality]] and published by Microsoft Games.
+*Monster Truck Madness 2* was released as a sequel to [[Monster Truck Madness 1]] in 1998. It was developed by [[Terminal Reality]] and published by Microsoft Games.
 
 ## File format reference
 

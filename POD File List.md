@@ -1,4 +1,4 @@
-## Monster Truck Madness 2
+## [[Monster Truck Madness 2]]
 
  * _cockpit.pod_: truck cockpits
  * _music.pod_: game music

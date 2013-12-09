@@ -7,9 +7,9 @@ POD files are simple container files housing other files like textures or models
  * [[Terminal Velocity]]
  * [[Fury3]]
  * [[Hellbender]]
- * [[Monster Truck Madness 1|MTM 1]]
+ * [[Monster Truck Madness 1]]
  * [[CART Precision Racing]]
- * [[Monster Truck Madness 2|MTM 2]]
+ * [[Monster Truck Madness 2]]
 
 ## Description
 

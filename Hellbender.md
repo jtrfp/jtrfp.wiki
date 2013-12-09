@@ -1,4 +1,4 @@
-*Hellbender* was released in 1996 as a sequel to [Fury 3](Fury3.md). It was developed by [[Terminal Reality]] and published by Microsoft. It is a science fiction flight simulator.
+*Hellbender* was released in 1996 as a sequel to [Fury3]. It was developed by [[Terminal Reality]] and published by Microsoft. It is a science fiction flight simulator.
 
 ## Howtos
 
@@ -8,7 +8,7 @@ Simply copy all files from the CD to your hard drive and run _hellbend.exe_. You
 
 ## Reference
 
-Hellbender uses the [POD1 file format](Pod1FormatReference.md) to store its data.
+Hellbender uses the [[POD1 file format|Pod 1 Format Reference]] to store its data.
 
 ## More info
 

@@ -4,7 +4,7 @@ POD5 files are simple container files housing other files like textures or model
 
 ## Used in
 
- * [Ghostbusters](Ghostbusters.md)
+ * [[Ghostbusters]]
 
 ## Description
 

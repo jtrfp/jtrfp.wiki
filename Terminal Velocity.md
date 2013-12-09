@@ -2,13 +2,13 @@
 
 ## Reference
 
-Terminal Velocity uses the [POD1 file format](Pod1FormatReference.md) to store its data.
+Terminal Velocity uses the [[POD1 file format|Pod1FormatReference]] to store its data.
 
 It furthermore uses following file formats within the POD files:
 
- * [ACT](ActFormatReference.md)
+ * [[ACT|Act Format Reference]]
  * ANI
- * [BIN](UnofficialBinFileFormat.md)
+ * [[BIN|Unofficial Bin File Format]]
  * DEF
  * DMO
  * FOG
@@ -22,7 +22,7 @@ It furthermore uses following file formats within the POD files:
  * NDX
  * PUP
  * QKE
- * [RAW](RawFormatReference.md)
+ * [[RAW|Raw Format Reference]]
  * TDF
  * TEX
  * TNL
