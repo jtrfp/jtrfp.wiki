@@ -16,7 +16,7 @@
 
 ## 0. About this file
 
-This file contains all the info I've gathered about the POD file format used by [TerminalReality Terminal Reality] Inc. (TRI) for the games [Monster Truck Madness 1](MTM1.md) & [2](MTM2.md) (MTM1 & MTM2), [CART Precision Racing (CPR)](CartPrecisionRacing.md), [Hellbender](Hellbender.md), and possibly [Fly!](Fly1.md). A POD file is a kind of uncompressed archive that is used to store several normally separate files in one big file (similar to a ZIP file with compression turned off).
+This file contains all the info I've gathered about the POD file format used by [TerminalReality Terminal Reality] Inc. (TRI) for the games [[Monster Truck Madness 1]] & [[2|Monster Truck Madness 2]] (MTM1 & MTM2), [[CART Precision Racing (CPR)|Cart Precision Racing]], [[Hellbender]], and possibly [[Fly!|Fly 1]]. A POD file is a kind of uncompressed archive that is used to store several normally separate files in one big file (similar to a ZIP file with compression turned off).
 
 The information in this file has been gathered by reverse engineering the POD files of Monster Truck Madness and has been used for my POD file merger PODMate2. The focus of this work has always been MTM, so you might be in for a surprise or two when you are working with Hellbender, CPR, or Fly! POD files.
 
