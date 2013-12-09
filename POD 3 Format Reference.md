@@ -4,8 +4,8 @@ POD3 files are simple container files housing other files like textures or model
 
 ## Used in
 
- * []Fly! II|Fly 2]]
+ * [[Fly! II|Fly 2]]
 
 ## Description
 
-See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/common/internal/pod/Pod3Loader.java) for details.
+See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod3Loader.java) for details.
