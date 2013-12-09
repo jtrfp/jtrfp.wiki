@@ -11,4 +11,4 @@ POD2 files are simple container files housing other files like textures or model
 
 ## Description
 
-See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/common/internal/pod/Pod2Loader.java) for details.
+See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod2Loader.java) for details.
