@@ -252,7 +252,7 @@ The two vb_tex_coord values map the vertices of the face to the texture. They ar
 
 (Thanks to GuitarBill for the info on 0x0A and 0x19!)
 
-Block 0x19 **and 0x05** is a special Face Type that follows after Color Blocks of type 0x0A. The header format is identical to that of the other Face Types, i.e.
+Block 0x19 is a special Face Type that follows after Color Blocks of type 0x0A. **0x05 is found in TV/FURY3 STARTUP.POD\TARGET.BIN but does not follow any color or texture block.** The header format is identical to that of the other Face Types, i.e.
 
 ```c
 struct face_block_header_0x19 {
@@ -269,6 +269,7 @@ struct face_block_header_0x19 {
 ```c
 int vb19_vertex_index;
 ```
+**Block 0x05's struct is identical to that of 0x19, however vertex indices are offset by the value stored in the model's bin_unknown2. To get the real index, subtract bin_unknown2 from the vertex index.**
 
 ### 3.9 Rotor Block 0x02
 
