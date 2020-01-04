@@ -2,7 +2,7 @@
 
 | Name                                     | Year | Codename         | Engine   | POD  | Platforms |
 |------------------------------------------|------|------------------|----------|------|-------------|
-| [[Terminal Velocity]]                    | 1995 | Velocity Brawl   |          | [[POD1|Pod 1 FormatReference]] | DOS, Win |
+| [[Terminal Velocity]]                    | 1995 | Velocity Brawl   |          | [[POD1]] | DOS, Win |
 | [[Fury3]]                                | 1995 | CyberUI          |          | [[POD1]] | Win |
 | [[Hellbender]]                           | 1996 | Maximum Velocity |          | [[POD1]] | Win |
 | [[Monster Truck Madness 1]]              | 1996 | Metal Crush 1    |          | [[POD1]] | Win |
