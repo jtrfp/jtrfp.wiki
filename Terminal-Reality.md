@@ -2,8 +2,8 @@
 
 | Name                                     | Year | Codename         | Engine   | POD  | Platforms |
 |------------------------------------------|------|------------------|----------|------|-------------|
-| [[Terminal Velocity]]                    | 1995 | Velocity Brawl   |          | [[POD1]] | DOS, Win |
-| [[Fury3]]                                | 1995 | CyberUI          |          | [[POD1]] | Win |
+| [[Terminal Velocity]]                    | 1995 | Velocity Brawl   |          | [POD1] | DOS, Win |
+| [[Fury3]]                                | 1995 | CyberUI          |          | [POD1] | Win |
 | [[Hellbender]]                           | 1996 | Maximum Velocity |          | [[POD1]] | Win |
 | [[Monster Truck Madness 1]]              | 1996 | Metal Crush 1    |          | [[POD1]] | Win |
 | [[CART Precision Racing]]                | 1997 | Indy Car  | Photex2  | POD1 | Win |
