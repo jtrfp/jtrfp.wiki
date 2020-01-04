@@ -11,7 +11,7 @@
 | [[Fly!]]                          | 1999 |                  |          | [[EPD]] | Win, MacOS |
 | [[Nocturne]]                             | 1999 |                  | Nocturne | [[POD2]] | Win |
 | [[4x4 Evo 1]]                            | 2000 | Metal Crush 3    | EVO      | [[POD2]] | Win, MacOS, PS2, DC |
-| [[Blair Witch Volume 1|Blair Witch 1]]   | 2000 |       | Nocturne | POD2 |  Win |
+| [[Blair Witch Volume 1]]   | 2000 |       | Nocturne | POD2 |  Win |
 | [[4x4 Evo 2]]                            | 2001 | Metal Crush 4    | EVO      | [[POD2]] | Win, MacOS, PS2, GC, Xbox |
 | [[Fly! II]]                        | 2001 |                  | Photex3  | [[POD3]] | Win, MacOS |
 | [[BloodRayne 1]]                         | 2002 |             |          | [[POD3]] | Win, MacOS, PS2, GC, Xbox |
