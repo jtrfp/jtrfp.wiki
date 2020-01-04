@@ -10,4 +10,4 @@ There are various versions of the POD files. There are not compatible with each 
   * file starts with *POD3* see [[POD3|Pod-3-Format-Reference]]
   * file starts with *POD2* see [[POD2|Pod-2-Format-Reference]]
   * file starts with *dxte* see [[EPD|Epd-Format-Reference]]
-  * else see [[POD1]|Pod-1-Format-Reference]]
+  * else see [[POD1|Pod-1-Format-Reference]]
