@@ -12,7 +12,7 @@ There are various versions of the POD files. There are not compatible with each 
   * file starts with *dxte* see [[EPD|Epd-Format-Reference]]
   * else see [[POD1|Pod-1-Format-Reference]]
 
-```
+```c
 enum pod_ident_type = { POD1 = 0, POD2, POD3, POD4, POD5, POD6, EPD, };    /* ident of POD format types     */
 #define POD_IDENT_TYPE_SIZE                  (EPD + 1)                     /* number of POD format types    */
 #define POD_IDENT_SIZE                       INT8_WIDTH * 4                /* file magic ident length       */
