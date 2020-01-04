@@ -24,7 +24,8 @@
 | [[SNK Arcade Classics Vol. 1|SNK Arcade]] | 2008 |                 |          |      | PS2, PSP, Wii |
 | The King of Fighters Collection: The Orochi Saga | 2008            |          |      |  [[POD4|Pod 4 Forma tReference]] | PS2, PSP, Wii |
 | Samurai Shodown Anthology                | 2009 |                  |          | POD4 | PS2, PSP, Wii |
-| Ghostbusters: The Video Game]            | 2009 | Proton           | Infernal | [[POD5|Pod 5 Format Reference]] | Win, PS3, Xbox360, PSP |
+| Ghostbusters: The Video Game             | 2009 | Proton           | Infernal | POD5 | Win, PS3, Xbox360, PSP |
+| Ghostbusters: The Video Game Remastered  | 2019 | Proton           | Infernal | POD6 | Win, PS3, Xbox360, PSP |
 | [[Def Jam Rapstar|Def Jam]]               | 2010 |                  | Infernal |      | PS3, Xbox360, Wii |
 | Kinect Star Wars                         | 2012 |                  |          |      | Xbox360 |
 | The Walking Dead: Survival Instinct      | 2013 |                  |          |      | Win, PS3, Xbox360, WiiU |
