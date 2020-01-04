@@ -2,30 +2,30 @@
 
 | Name                                     | Year | Codename         | Engine   | POD  | Platforms |
 |------------------------------------------|------|------------------|----------|------|-------------|
-| [[Terminal Velocity]]                    | 1995 | Velocity Brawl   | Photex   | [[POD]] | DOS, Win |
-| [[Fury3]]                                | 1995 | CyberUI          | Photex   | [[POD1]] | Win |
-| [[Hellbender]]                           | 1996 | Maximum Velocity |          | [[POD1]] | Win |
-| [[Monster Truck Madness 1]]              | 1996 | Metal Crush 1    | Photex   | [[POD1]] | Win |
-| [[CART Precision Racing]]                | 1997 | Indy Car  | Photex2  | POD1 | Win |
-| [[Monster Truck Madness 2]]              | 1998 | Metal Crush 2    | Photex2  | POD1 | Win |
-| [[Fly!]]                                 | 1999 |                  | Photex   | [[EPD]] | Win, MacOS |
-| [[Nocturne]]                             | 1999 |                  | Nocturne | [[POD2]] | Win |
-| [[4x4 Evo 1]]                            | 2000 | Metal Crush 3    | EVO      | [[POD2]] | Win, MacOS, PS2, DC |
-| [[Blair Witch Volume 1]]   | 2000 |       | Nocturne | POD2 |  Win |
-| [[4x4 Evo 2]]                            | 2001 | Metal Crush 4    | EVO      | [[POD2]] | Win, MacOS, PS2, GC, Xbox |
-| [[Fly! II]]                        | 2001 |                  | Photex3  | [[POD3]] | Win, MacOS |
-| [[BloodRayne 1]]                         | 2002 |             |          | [[POD3]] | Win, MacOS, PS2, GC, Xbox |
-| [[BloodRayne 2]]                         | 2004 |             |          | [[POD3]] | Win, Xbox, PS2 |
+| [[Terminal Velocity]]                    | 1995 | Velocity Brawl   | Photex   | [[POD-1-Format-Reference]] | DOS, Win |
+| [[Fury3]]                                | 1995 | CyberUI          | Photex   | [[POD-1-Format-Reference]] | Win |
+| [[Hellbender]]                           | 1996 | Maximum Velocity |          | [[POD-1-Format-Reference]] | Win |
+| [[Monster Truck Madness 1]]              | 1996 | Metal Crush 1    | Photex   | [[POD-1-Format-Reference]] | Win |
+| [[CART Precision Racing]]                | 1997 | Indy Car  | Photex2  | [[POD-1-Format-Reference]] | Win |
+| [[Monster Truck Madness 2]]              | 1998 | Metal Crush 2    | Photex2  | [[POD-1-Format-Reference]] | Win |
+| [[Fly!]]                                 | 1999 |                  | Photex   | [[EPD-Format-Reference]] | Win, MacOS |
+| [[Nocturne]]                             | 1999 |                  | Nocturne | [[POD-2-Format-Reference]] | Win |
+| [[4x4 Evo 1]]                            | 2000 | Metal Crush 3    | EVO      | [[POD-2-Format-Reference]] | Win, MacOS, PS2, DC |
+| [[Blair Witch Volume 1]]   | 2000 |       | Nocturne | [[POD-2-Format-Reference]] |  Win |
+| [[4x4 Evo 2]]                            | 2001 | Metal Crush 4    | EVO      | [[POD-2-Format-Reference]] | Win, MacOS, PS2, GC, Xbox |
+| [[Fly! II]]                        | 2001 |                  | Photex3  | [[POD-3-Format-Reference]] | Win, MacOS |
+| [[BloodRayne 1]]                         | 2002 |             |          | [[POD-3-Format-Reference]] | Win, MacOS, PS2, GC, Xbox |
+| [[BloodRayne 2]]                         | 2004 |             |          | [[POD-3-Format-Reference]] | Win, Xbox, PS2 |
 | [[RoadKill]]                             | 2003 |             |          |      | PS2, GC, Xbox |
-| [[BlowOut]]                              | 2004 |                  |          | [[POD3]] | Win, PS2, GC, Xbox |
-| [[Aeon Flux]]                            | 2005 |                  |          | [[POD3]] | PS2, Xbox |
+| [[BlowOut]]                              | 2004 |                  |          | [[POD-3-Format-Reference]] | Win, PS2, GC, Xbox |
+| [[Aeon Flux]]                            | 2005 |                  |          | [[POD-3-Format-Reference]] | PS2, Xbox |
 | [[Spy Hunter: Nowhere to Run]] | 2006 |                 |          |      | Win, PS2, Xbox |
 | [[Metal Slug Anthology]]     | 2006 |                   |          |      | PS2, PSP, Wii |
 | [[SNK Arcade Classics Vol. 1]] | 2008 |                 |          |      | PS2, PSP, Wii |
-| [[The King of Fighters Collection: The Orochi Saga]] | 2008            |          |      |  [[POD4]] | PS2, PSP, Wii |
-| [[Samurai Shodown Anthology]]                | 2009 |                  |          | [[POD4]] | PS2, PSP, Wii |
-| [[Ghostbusters: The Video Game]]             | 2009 | Proton           | Infernal | [[POD5]] | Win, PS3, Xbox360, PSP |
-| [[Ghostbusters: The Video Game Remastered]]  | 2019 | Proton           | Infernal | [[POD6]] | Win, PS3, Xbox360, PSP |
+| [[The King of Fighters Collection: The Orochi Saga]] | 2008            |          |      |  [[POD-4-Format-Reference]] | PS2, PSP, Wii |
+| [[Samurai Shodown Anthology]]                | 2009 |                  |          | [[POD-4-Format-Reference]] | PS2, PSP, Wii |
+| [[Ghostbusters: The Video Game]]             | 2009 | Proton           | Infernal | [[POD-5-Format-Reference]] | Win, PS3, Xbox360, PSP |
+| [[Ghostbusters: The Video Game Remastered]]  | 2019 | Proton           | Infernal | [[POD-6-Format-Reference]] | Win, PS3, Xbox360, PSP |
 | [[Def Jam Rapstar]]               | 2010 |                  | Infernal |      | PS3, Xbox360, Wii |
 | [[Kinect Star Wars]]                         | 2012 |                  |          |      | Xbox360 |
 | [[The Walking Dead: Survival Instinct]]      | 2013 |                  |          |      | Win, PS3, Xbox360, WiiU |
