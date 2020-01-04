@@ -12,6 +12,7 @@
    * [[POD3|Pod 3 Format Reference]]
    * [[POD4|Pod 4 Format Reference]]
    * [[POD5|Pod 5 Format Reference]]
+   * [[POD6|Pod 6 Format Reference]]
    * [[RAW|Raw Format Reference]]
    * [[SIT|Sit Format Reference]]
    * [[TRK|TRK Format Reference]]
