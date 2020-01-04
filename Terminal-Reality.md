@@ -22,12 +22,12 @@
 | [[Spy Hunter: Nowhere to Run]] | 2006 |                 |          |      | Win, PS2, Xbox |
 | [[Metal Slug Anthology]]     | 2006 |                   |          |      | PS2, PSP, Wii |
 | [[SNK Arcade Classics Vol. 1]] | 2008 |                 |          |      | PS2, PSP, Wii |
-| The King of Fighters Collection: The Orochi Saga | 2008            |          |      |  [[POD4]] | PS2, PSP, Wii |
-| Samurai Shodown Anthology                | 2009 |                  |          | [[POD4]] | PS2, PSP, Wii |
+| [[The King of Fighters Collection: The Orochi Saga]] | 2008            |          |      |  [[POD4]] | PS2, PSP, Wii |
+| [[Samurai Shodown Anthology]]                | 2009 |                  |          | [[POD4]] | PS2, PSP, Wii |
 | [[Ghostbusters: The Video Game]]             | 2009 | Proton           | Infernal | [[POD5]] | Win, PS3, Xbox360, PSP |
 | [[Ghostbusters: The Video Game Remastered]]  | 2019 | Proton           | Infernal | [[POD6]] | Win, PS3, Xbox360, PSP |
 | [[Def Jam Rapstar]]               | 2010 |                  | Infernal |      | PS3, Xbox360, Wii |
-| Kinect Star Wars                         | 2012 |                  |          |      | Xbox360 |
-| The Walking Dead: Survival Instinct      | 2013 |                  |          |      | Win, PS3, Xbox360, WiiU |
+| [[Kinect Star Wars]]                         | 2012 |                  |          |      | Xbox360 |
+| [[The Walking Dead: Survival Instinct]]      | 2013 |                  |          |      | Win, PS3, Xbox360, WiiU |
 
 More information see [www.terminalreality.com](http://www.terminalreality.com/).
