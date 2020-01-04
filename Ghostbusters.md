@@ -9,4 +9,4 @@ Ghostbusters  uses the [[POD5 file format|Pod 5 Format Reference]] to store its 
 
 # More info
 
- * [http://en.wikipedia.org/wiki/Ghostbusters_(2008_video_game)]
+ * [Ghostbusters: The Video Game](https://en.wikipedia.org/wiki/Ghostbusters:_The_Video_Game)
