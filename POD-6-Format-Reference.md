@@ -12,6 +12,7 @@ The file starts with a *header block* of 4 bytes size. It gives the amount of fi
 The file amount is calculated as follows:
 
 ```c
+/* 20 bytes */
 #define POD_HEADER_POD6_SIZE (POD_HEADER_IDENT_SIZE + \ 
                               POD_HEADER_FILE_COUNT_SIZE + \ 
                               POD_HEADER_VERSION_SIZE + \ 
@@ -42,7 +43,7 @@ typedef struct pod_header_pod6_s
 ```c
 /* POD6 entry data structure */
 typedef struct pod6_entry_s {
-        pod_number_t path_offset; /* names = &(SEEK_SET + name_offset + header.names_offset] */
+        pod_number_t path_offset;
         pod_number_t size;
         pod_number_t offset;
         pod_number_t uncompressed;
@@ -53,17 +54,11 @@ typedef struct pod6_entry_s {
 
 ```
 ```c
-numFiles = header[0] + header[1] * 2^8 + header[2] * 2^16 + header[3] * 2^24
+fseek(file, header.index_offset + (index * POD6_DIR_ENTRY_SIZE), SEEK_SET);
+fread(&entries[index], POD_NUMBER_SIZE, 1, file); 
+fseek(file, header.index_offset + (header.file_count * POD6_DIR_ENTRY_SIZE) + entry.path_offset, SEEK_SET);
+fread(&file_name[index], POD_CHAR_SIZE, POD_DIR_ENTRY_POD6_FILENAME_SIZE, file);
 ```
-
-```c
-fileSize[i] = file[i][32] + file[i][33] * 2^8 + file[i][34] * 2^16 + file[i][35] * 2^24
-```
-
-Example: the first file (`i = 0`) in MTM2 crazy98.pod is `ART\BACKHOE.ACT` with size 768 bytes.
-
-After those there is the *contents block*. It contains `numFiles` *content blocks* of size `fileSize[i]`.
-
 ## Structure
 
 The POD file structure is as follows:
@@ -73,24 +68,4 @@ header
 comment
 files
 contents
-```
-
-With decomposition:
-
-```c
-files = file[0] ... file[numFiles - 1]
-file[i] = filePath[i], fileSize[i], unknows
-filePath[i] = file[i][0] ... file[i][31]
-fileSize[i] = file[i][32] ... file[i][35]
-contents = content[0] ... content[numFiles - 1]
-```
-
-With variables:
-
-```c
-header: size (calculation see above) of length 4
-comment: ASCII string of length 80
-filePath[i]: ASCII string of length 32
-fileSize[i]: size (calculation see above) of length 4
-content[i]: binary data of length fileSize[i]
 ```
