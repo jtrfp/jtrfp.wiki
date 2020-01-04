@@ -8,4 +8,4 @@ POD6 files are simple container files housing other files like textures or model
 
 ## Description
 
-See [Git](https://github.com/jopadan/podextract/podextract.py) for details.
+See [Git](https://github.com/jopadan/podextract/blob/master/podextract.py) for details.
