@@ -4,7 +4,7 @@ POD6 files are simple container files housing other files like textures or model
 
 ## Used in
 
- * [[Ghostbusters: The Video Game Remastered](https://playghostbusters.com/en/)]
+ * [Ghostbusters: The Video Game Remastered](https://en.wikipedia.org/wiki/Ghostbusters:_The_Video_Game)
 
 ## Description
 
