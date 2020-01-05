@@ -73,11 +73,11 @@ variable length of 32, 64, 80, 128 or 256 characters
 ```c
 typedef enum pod_filename_length_e 
 {
-   POD_STRING_32=32, 
-   POD_STRING_64=64,
-   POD_STRING_80=80,
-   POD_STRING_128=128, 
-   POD_STRING_256=256,
+   POD_STRING_32  =  32, 
+   POD_STRING_64  =  64,
+   POD_STRING_80  =  80,
+   POD_STRING_128 = 128, 
+   POD_STRING_256 = 256,
 } pod_filename_length_t;
 
 pod_filename_length_t POD_FILENAME_LENGTH;
