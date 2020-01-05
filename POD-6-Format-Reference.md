@@ -69,5 +69,18 @@ files
 /* entry.path_offset   */ pod_char_t filenames[header.size_index];
 ```
 filenames is structured as an array of null-terminated strings with
-length 32, 64, 80 or 256 characters auto fi with nullupto
-next maximum size.
+variable length of 32, 64, 80, 128 or 256 characters
+```c
+typedef enum pod_filename_length_e { POD_STRING_32=32, POD_STRING_64=64, POD_STRING_80=80, POD_STRING_128=128, POD_STRING_256=256, } pod_filename_length_t;
+
+pod_filename_length_t POD_FILENAME_LENGTH;
+
+size_t pod_strlen_min(size_t len)
+{
+        return (len <= POD_STRING_32  ? POD_STRING_32  :
+                len <= POD_STRING_64  ? POD_STRING_64  :
+                len <= POD_STRING_80  ? POD_STRING_80  :
+                len <= POD_STRING_128 ? POD_STRING_128 :
+                                        POD_STRING_256);
+}
+```
