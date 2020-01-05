@@ -54,9 +54,9 @@ typedef struct pod6_entry_s {
 ```
 ```c
 fseek(file, header.index_offset + (index * POD6_DIR_ENTRY_SIZE), SEEK_SET);
-fread(&entries[index], POD_NUMBER_SIZE, 1, file); 
+fread(&entries[index], POD_NUMBER_SIZE, POD6_DIR_ENTRY_SIZE/POD_NUMER_SIZE, file); 
 fseek(file, header.index_offset + (header.file_count * POD6_DIR_ENTRY_SIZE) + entry.path_offset, SEEK_SET);
-fread(&file_name[index], POD_CHAR_SIZE, POD_DIR_ENTRY_POD6_FILENAME_SIZE, file);
+fread(filenames, POD_CHAR_SIZE, header.size_index, file);
 ```
 ## Structure
 
@@ -64,7 +64,10 @@ The POD file structure is as follows:
 
 ```c
 header
-comment
 files
-contents
+/* header.index_offset */ pod6_entry_t entries[header.file_count];
+/* entry.path_offset   */ pod_char_t filenames[header.size_index];
 ```
+filenames is structured as an array of null-terminated strings with
+length 32, 64, 80 or 256 characters auto fi with nullupto
+next maximum size.
