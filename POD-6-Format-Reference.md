@@ -60,11 +60,12 @@ fread(filenames, POD_CHAR_SIZE, header.size_index, file);
 ```
 ## Structure
 
-The POD file structure is as follows:
+The POD 6 file structure is as follows:
 
 ```c
 pod6_header_t header;
 void*         contents;
+/* header.index_offset */
 pod6_entry_t  entries[header.file_count];
 pod_char_t    filenames[header.size_index];
 ```
