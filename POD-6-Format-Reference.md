@@ -8,7 +8,7 @@ POD6 files are simple container files housing other files like textures or model
 
 ## Description
 
-The file starts with a *header block* of 4 bytes size. It gives the amount of files contained in this pod file. 
+The file starts with a *header block* of 20 bytes size.
 
 ```c
 /* 20 bytes */
