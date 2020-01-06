@@ -85,7 +85,7 @@ size_t file_size = header.index_offset
                    + header.file_count * sizeof(pod6_header_t) 
                    + header.size_index;
 ```
-contents contains header.index_offset - sizeof(header) bytes of data
+contents contains ```c header.index_offset - sizeof(header)``` bytes of data
 referenced by entries.offset.
 filenames is structured as an array of null-terminated strings with
 variable length of 32, 64, 80, 128 or 256 characters
