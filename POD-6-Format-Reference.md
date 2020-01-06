@@ -33,7 +33,7 @@ typedef struct pod_header_pod6_s
 
 The POD 6 directory entry is a block of 24 bytes data containing
 6 4-byte unsigned integer numbers describing the data entry at offset 
- m
+
 ```c
 /* 24 bytes */ 
 #define POD_DIR_ENTRY_POD6_SIZE (POD_DIR_ENTRY_PATH_OFFSET_SIZE + \ 
@@ -85,10 +85,12 @@ size_t file_size = header.index_offset
                    + header.file_count * sizeof(pod6_header_t) 
                    + header.size_index;
 ```
-contents contains ```c header.index_offset - sizeof(header)``` bytes of data
-referenced by entries.offset.
-filenames is structured as an array of null-terminated strings with
+`contents` contains `header.index_offset - sizeof(header)` bytes of data
+referenced by `entry.offset`.
+
+`filenames` is structured as an array of null-terminated strings with
 variable length of 32, 64, 80, 128 or 256 characters
+
 ```c
 typedef enum pod_filename_length_e 
 {
