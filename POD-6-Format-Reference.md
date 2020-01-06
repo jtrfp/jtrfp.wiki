@@ -73,8 +73,13 @@ typedef struct pod6_file_s {
         + (header.file_count * sizeof(pod6_entry_t)
         + entries[0].path_offset
      */
-     pod_char_t    filenames[header.size_index];
+     pod_char_t    filenames[header.size_index];      
 } pod6_file_t;
+
+/* total file size calculation */
+size_t file_size = header.index_offset 
+                   + header.file_count * sizeof(pod6_header_t) 
+                   + header.size_index;
 ```
 filenames is structured as an array of null-terminated strings with
 variable length of 32, 64, 80, 128 or 256 characters
@@ -98,4 +103,12 @@ size_t pod_strlen_min(size_t len)
                 len <= POD_STRING_128 ? POD_STRING_128 :
                                         POD_STRING_256);
 }
+
+
+pod_filename_length_t filenames_len[header.file_count];
+
+/* get the length of every filename string */
+for (int i = 0; i < pod_header.file_count; i++)
+        filename_len[i] = pod_strlen_min(strlen(names + entries[i].path_offset));
+
 ```
