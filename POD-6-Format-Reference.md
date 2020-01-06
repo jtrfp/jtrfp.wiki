@@ -68,8 +68,10 @@ typedef struct pod6_file_s {
      void*         contents;
      /* header.index_offset */
      pod6_entry_t  entries[header.file_count];
-     /* header.index_offset + (header.file_count * sizeof(pod6_entry_t)
-                            + entries[0].path_offset
+     /* 
+        header.index_offset 
+        + (header.file_count * sizeof(pod6_entry_t)
+        + entries[0].path_offset
      */
      pod_char_t    filenames[header.size_index];
 } pod6_file_t;
