@@ -109,6 +109,6 @@ pod_filename_length_t filenames_len[header.file_count];
 
 /* get the length of every filename string */
 for (int i = 0; i < pod_header.file_count; i++)
-        filename_len[i] = pod_strlen_min(strlen(names + entries[i].path_offset));
+        filename_len[i] = pod_strlen_min(strlen(filenames + entries[i].path_offset));
 
 ```
