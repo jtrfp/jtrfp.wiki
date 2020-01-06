@@ -63,11 +63,13 @@ fread(filenames, POD_CHAR_SIZE, header.size_index, file);
 The POD 6 file structure is as follows:
 
 ```c
-pod6_header_t header;
-void*         contents;
-/* header.index_offset */
-pod6_entry_t  entries[header.file_count];
-pod_char_t    filenames[header.size_index];
+typedef struct pod6_file_s {
+     pod6_header_t header;
+     void*         contents;
+     /* header.index_offset */
+     pod6_entry_t  entries[header.file_count];
+     pod_char_t    filenames[header.size_index];
+} pod6_file_t;
 ```
 filenames is structured as an array of null-terminated strings with
 variable length of 32, 64, 80, 128 or 256 characters
