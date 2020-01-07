@@ -36,12 +36,12 @@ The POD 6 directory entry is a block of 24 bytes data containing
 
 ```c
 /* 24 bytes */ 
-#define POD_DIR_ENTRY_POD6_SIZE (POD_DIR_ENTRY_PATH_OFFSET_SIZE + \ 
-                                 POD_DIR_ENTRY_SIZE_SIZE + \ 
-                                 POD_DIR_ENTRY_OFFSET_SIZE + \ 
-                                 POD_DIR_ENTRY_UNCOMPRESSED_SIZE + \ 
-                                 POD_DIR_ENTRY_COMPRESSION_LEVEL_SIZE + \ 
-                                 POD_DIR_ENTRY_ZERO_SIZE) 
+#define POD_ENTRY_POD6_SIZE (POD_ENTRY_PATH_OFFSET_SIZE + \ 
+                                 POD_ENTRY_SIZE_SIZE + \ 
+                                 POD_ENTRY_OFFSET_SIZE + \ 
+                                 POD_ENTRY_UNCOMPRESSED_SIZE + \ 
+                                 POD_ENTRY_COMPRESSION_LEVEL_SIZE + \ 
+                                 POD_ENTRY_ZERO_SIZE) 
 ```
 ```c
 /* POD6 entry data structure */
@@ -57,7 +57,7 @@ typedef struct pod_entry_pod6_s {
 
 ```
 ```c
-fseek(file, header.index_offset + (index * POD6_DIR_ENTRY_SIZE), SEEK_SET);
+fseek(file, header.index_offset + (index * POD_ENTRY_POD6_SIZE), SEEK_SET);
 fread(&entries[index], POD_NUMBER_SIZE, POD_ENTRY_POD6_SIZE/POD_NUMER_SIZE, file); 
 fseek(file, header.index_offset + (header.file_count * POD_ENTRY_POD6_SIZE) + entry.path_offset, SEEK_SET);
 fread(filenames, POD_CHAR_SIZE, header.size_index, file);
