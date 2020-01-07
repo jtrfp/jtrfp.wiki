@@ -88,8 +88,9 @@ size_t file_size = header.index_offset
 `contents` contains `header.index_offset - sizeof(header)` bytes of data
 referenced by `entry.offset`.
 
-`filenames` is structured as an array of null-terminated strings with
-variable length of 32, 64, 80, 128 or 256 characters
+`filenames` is structured as an array of null-terminated strings 
+ at the size of SIMD registers and IEEE754 double extended
+ floating-point register length
 
 ```c
 typedef enum pod_filename_length_e 
