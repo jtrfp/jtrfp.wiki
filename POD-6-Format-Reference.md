@@ -30,12 +30,8 @@ typedef struct pod_header_pod6_s
         pod_number_t size_index;
 } pod_header_pod6_t;
 ```
-
 The POD 6 directory entry is a block of 24 bytes structured into
 6 `pod_number_t` referencing the data and its name.
-
-`compression_level` bitmask flag field defaulting to 8 indicates the
-compression used.
 
 ```c
 /* 24 bytes */ 
@@ -59,6 +55,10 @@ typedef struct pod_entry_pod6_s {
 
 
 ```
+
+`compression_level` bitmask flag field defaulting to 8 indicates the
+compression used.
+
 ```c
 fseek(file, header.index_offset + (index * POD_ENTRY_POD6_SIZE), SEEK_SET);
 fread(&entries[index], POD_NUMBER_SIZE, POD_ENTRY_POD6_SIZE/POD_NUMER_SIZE, file); 
