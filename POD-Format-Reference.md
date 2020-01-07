@@ -36,3 +36,9 @@ typedef int8_t                               pod_char_t
 #define POD_ENTRY_CHECKSUM_DEFAULT           0x20444542
 #define POD_ENTRY_TIMESTAMP_DEFAULT          0x42494720
 #define POD_HEADER_UNKNOWN10C_DEFAULT        0x58585858
+```
+## Status
+
+**TODO**
+Identify the compression and checksum algorithm used in different POD file format derivates.
+
