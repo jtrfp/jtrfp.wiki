@@ -17,17 +17,17 @@ enum pod_ident_type = { POD1 = 0, POD2, POD3, POD4, POD5, POD6, EPD, };
 #define POD_IDENT_TYPE_SIZE                  (EPD + 1)
 #define POD_IDENT_SIZE                       (sizeof(pod_char_t) * 4)
 
-/* map pod ident type enum id to file magic ident null terminated string                                    */
+/* map pod ident type enum id to file magic ident null terminated string */
 char POD_IDENT[ POD_IDENT_TYPE_SIZE ][ POD_IDENT_SIZE + 1 ] =
 { 
     "\0POD1", "POD2\0", "POD3\0", 
     "POD4\0", "POD5\0", "POD6\0", "dtxe\0"
 };
 
-/* standard main variable type sizes common to all POD file formats                                          */
+/* standard main variable type sizes common to all POD file formats      */
 typedef uint32_t                             pod_number_t
 typedef int8_t                               pod_char_t
-/* constants common to all POD file formats                                                                  */
+/* constants common to all POD file formats                              */
 #define POD_NUMBER_SIZE                      (sizeof(pod_number_t))
 #define POD_COMMENT_SIZE                     (sizeof(pod_char_t) * 80)
 #define EPD_COMMENT_SIZE                     (sizeof(pod_char_t) * 256)
