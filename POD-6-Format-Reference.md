@@ -32,7 +32,8 @@ typedef struct pod_header_pod6_s
 ```
 
 The POD 6 directory entry is a block of 24 bytes structured into
-6 `pod_number_t` referencing the data and its name..
+6 `pod_number_t` referencing the data and its name.
+
 `compression_level` bitmask flag field defaulting to 8 indicates the
 compression used.
 
