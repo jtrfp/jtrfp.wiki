@@ -32,16 +32,18 @@ typedef struct pod_header_pod6_s
 ```
 
 The POD 6 directory entry is a block of 24 bytes data containing
-6 4-byte unsigned integer numbers describing the data entry at offset 
+6 `pod_number_t` referencing the data and its name at `offset`.
+`compression_level` bitmask field defaulting to 8 indicates the
+compression used.
 
 ```c
 /* 24 bytes */ 
 #define POD_ENTRY_POD6_SIZE (POD_ENTRY_PATH_OFFSET_SIZE + \ 
-                                 POD_ENTRY_SIZE_SIZE + \ 
-                                 POD_ENTRY_OFFSET_SIZE + \ 
-                                 POD_ENTRY_UNCOMPRESSED_SIZE + \ 
-                                 POD_ENTRY_COMPRESSION_LEVEL_SIZE + \ 
-                                 POD_ENTRY_ZERO_SIZE) 
+                             POD_ENTRY_SIZE_SIZE + \ 
+                             POD_ENTRY_OFFSET_SIZE + \ 
+                             POD_ENTRY_UNCOMPRESSED_SIZE + \ 
+                             POD_ENTRY_COMPRESSION_LEVEL_SIZE + \ 
+                             POD_ENTRY_ZERO_SIZE) 
 ```
 ```c
 /* POD6 entry data structure */
