@@ -90,7 +90,8 @@ referenced by `entry.offset`.
 
 `filenames` is structured as an array of null-terminated strings 
  at the size of SIMD registers and IEEE754 double extended
- floating-point register length
+ floating-point register length padded with null-termination
+ up to next supremum register size.
 
 ```c
 typedef enum pod_filename_length_e 
