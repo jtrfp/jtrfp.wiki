@@ -15,7 +15,7 @@ There are various versions of the POD files. There are not compatible with each 
 ```c
 enum pod_ident_type = { POD1 = 0, POD2, POD3, POD4, POD5, POD6, EPD, };
 #define POD_IDENT_TYPE_SIZE                  (EPD + 1)
-#define POD_IDENT_SIZE                       (sizeof(pod_char_t) * 4)
+#define POD_IDENT_SIZE                       (4)
 
 /* map pod ident type enum id to file magic ident null terminated string */
 char POD_IDENT[ POD_IDENT_TYPE_SIZE ][ POD_IDENT_SIZE + 1 ] =
@@ -29,8 +29,9 @@ typedef uint32_t                             pod_number_t
 typedef int8_t                               pod_char_t
 /* constants common to all POD file formats                              */
 #define POD_NUMBER_SIZE                      (sizeof(pod_number_t))
-#define POD_COMMENT_SIZE                     (sizeof(pod_char_t) * 80)
-#define EPD_COMMENT_SIZE                     (sizeof(pod_char_t) * 256)
+#define POD_CHAR_SIZE                        (sizeof(pod_char_t))
+#define POD_COMMENT_SIZE                     (80)
+#define EPD_COMMENT_SIZE                     (256)
 #define POD_HEADER_CHECKSUM_DEFAULT          0x44424247
 #define POD_ENTRY_CHECKSUM_DEFAULT           0x20444542
 #define POD_ENTRY_TIMESTAMP_DEFAULT          0x42494720
