@@ -45,21 +45,21 @@ The POD 6 directory entry is a block of 24 bytes data containing
 ```
 ```c
 /* POD6 entry data structure */
-typedef struct pod6_entry_s {
+typedef struct pod_entry_pod6_s {
         pod_number_t path_offset;
         pod_number_t size;
         pod_number_t offset;
         pod_number_t uncompressed;
         pod_number_t compression_level;
         pod_number_t zero;
-} pod6_entry_t;
+} pod_entry_pod6_t;
 
 
 ```
 ```c
 fseek(file, header.index_offset + (index * POD6_DIR_ENTRY_SIZE), SEEK_SET);
-fread(&entries[index], POD_NUMBER_SIZE, POD6_DIR_ENTRY_SIZE/POD_NUMER_SIZE, file); 
-fseek(file, header.index_offset + (header.file_count * POD6_DIR_ENTRY_SIZE) + entry.path_offset, SEEK_SET);
+fread(&entries[index], POD_NUMBER_SIZE, POD_ENTRY_POD6_SIZE/POD_NUMER_SIZE, file); 
+fseek(file, header.index_offset + (header.file_count * POD_ENTRY_POD6_SIZE) + entry.path_offset, SEEK_SET);
 fread(filenames, POD_CHAR_SIZE, header.size_index, file);
 ```
 ## Structure
@@ -67,22 +67,22 @@ fread(filenames, POD_CHAR_SIZE, header.size_index, file);
 The POD 6 file structure is as follows:
 
 ```c
-typedef struct pod6_file_s {
+typedef struct pod_file_pod6_s {
      pod6_header_t header;
      void*         contents;
      /* header.index_offset */
-     pod6_entry_t  entries[header.file_count];
+     pod_entry_pod6_t  entries[header.file_count];
      /* 
         header.index_offset 
-        + (header.file_count * sizeof(pod6_entry_t)
+        + (header.file_count * sizeof(pod_entry_pod6_t)
         + entries[0].path_offset
      */
      pod_char_t    filenames[header.size_index];      
-} pod6_file_t;
+} pod_file_pod6_t;
 
 /* total file size calculation */
 size_t file_size = header.index_offset 
-                   + header.file_count * sizeof(pod6_header_t) 
+                   + header.file_count * sizeof(pod_header_pod6_t) 
                    + header.size_index;
 ```
 `contents` contains `header.index_offset - sizeof(header)` bytes of data
