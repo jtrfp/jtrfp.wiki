@@ -13,9 +13,9 @@ There are various versions of the POD files. There are not compatible with each 
   * else see [[POD1|Pod-1-Format-Reference]]
 
 ```c
-enum pod_ident_type = { POD1 = 0, POD2, POD3, POD4, POD5, POD6, EPD, };    /* ident of POD format types     */
-#define POD_IDENT_TYPE_SIZE                  (EPD + 1)                     /* number of POD format types    */
-#define POD_IDENT_SIZE                       (sizeof(pod_char_t) * 4)      /* file magic ident length       */
+enum pod_ident_type = { POD1 = 0, POD2, POD3, POD4, POD5, POD6, EPD, };
+#define POD_IDENT_TYPE_SIZE                  (EPD + 1)
+#define POD_IDENT_SIZE                       (sizeof(pod_char_t) * 4)
 
 /* map pod ident type enum id to file magic ident null terminated string                                    */
 char POD_IDENT[ POD_IDENT_TYPE_SIZE ][ POD_IDENT_SIZE + 1 ] =
@@ -25,13 +25,13 @@ char POD_IDENT[ POD_IDENT_TYPE_SIZE ][ POD_IDENT_SIZE + 1 ] =
 };
 
 /* standard main variable type sizes common to all POD file formats                                          */
-typedef uint32_t                             pod_number_t                  /* standard number type           */
-typedef int8_t                               pod_char_t                    /* standard character type        */
+typedef uint32_t                             pod_number_t
+typedef int8_t                               pod_char_t
 /* constants common to all POD file formats                                                                  */
-#define POD_NUMBER_SIZE                      (sizeof(pod_number_t))        /* length of a numerical entry    */
-#define POD_COMMENT_SIZE                     (sizeof(pod_char_t) * 80)     /* comment length of POD format   */
-#define EPD_COMMENT_SIZE                     (sizeof(pod_char_t) * 256)    /* comment length of EPD format   */
-#define POD_HEADER_CHECKSUM_DEFAULT          0x44424247                    /* default checksum of POD file   */
-#define POD_ENTRY_CHECKSUM_DEFAULT           0x20444542                    /* default checksum of POD entry  */
-#define POD_ENTRY_TIMESTAMP_DEFAULT          0x42494720                    /* default timestamp of POD entry */
-#define POD_HEADER_UNKNOWN10C_DEFAULT        0x58585858                    /* default value of unknown10c    */
+#define POD_NUMBER_SIZE                      (sizeof(pod_number_t))
+#define POD_COMMENT_SIZE                     (sizeof(pod_char_t) * 80)
+#define EPD_COMMENT_SIZE                     (sizeof(pod_char_t) * 256)
+#define POD_HEADER_CHECKSUM_DEFAULT          0x44424247
+#define POD_ENTRY_CHECKSUM_DEFAULT           0x20444542
+#define POD_ENTRY_TIMESTAMP_DEFAULT          0x42494720
+#define POD_HEADER_UNKNOWN10C_DEFAULT        0x58585858
