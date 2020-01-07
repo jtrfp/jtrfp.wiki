@@ -14,12 +14,23 @@ POD2 files are simple container files housing other files like textures or model
 See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod2Loader.java) for details.
 
 ```c
-    /* 96 bytes */
-    typedef struct pod_header_pod2_s {
-        pod_char_t   ident[POD_IDENT_SIZE]; /* always POD2 */
-        pod_number_t checksum;
-        pod_char_t   comment[POD_COMMENT_SIZE];
-        pod_number_t file_count;
-        pod_number_t audit_file_count;
-    } pod_header_pod2_t;
+/* 96 bytes */
+typedef struct pod_header_pod2_s {
+    pod_char_t   ident[POD_IDENT_SIZE]; /* always POD2 */
+    pod_number_t checksum;
+    pod_char_t   comment[POD_COMMENT_SIZE];
+    pod_number_t file_count;
+    pod_number_t audit_file_count;
+} pod_header_pod2_t;
+```
+
+```c
+typedef struct pod_entry_pod2_s {
+    pod_number_t path_offset;
+    pod_number_t size;
+    pod_number_t offset;
+    pod_number_t timestamp;
+    pod_number_t checksum;
+    pod_char_t name[POD_ENTRY_POD2_FILENAME_SIZE];
+} pod_entry_pod2_t;
 ```
