@@ -1,0 +1,25 @@
+*All information here is to my best knowledge, is is not proven by any official reference manual by [[Terminal Reality]].*
+
+POD2 files are simple container files housing other files like textures or models. File extension is _pod_.
+
+## Used in
+
+* [[4x4 Evo 1]]
+* [[4x4 Evo 2]]
+* [[Blair Witch Volume 1: Rustin Parr|Blair Witch 1]]
+* [[Nocturne]]
+
+## Description
+
+See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod2Loader.java) for details.
+
+```c
+    /* 96 bytes */
+    typedef struct pod_header_pod2_s {
+        pod_char_t   ident[POD_IDENT_SIZE]; /* always POD2 */
+        pod_number_t checksum;
+        pod_char_t   comment[POD_COMMENT_SIZE];
+        pod_number_t file_count;
+        pod_number_t audit_file_count;
+    } pod_header_pod2_t;
+```
