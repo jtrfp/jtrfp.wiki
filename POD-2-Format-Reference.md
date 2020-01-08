@@ -31,6 +31,16 @@ typedef struct pod_entry_pod2_s {
     pod_number_t offset;
     pod_number_t timestamp;
     pod_number_t checksum;
-    pod_char_t name[POD_ENTRY_POD2_FILENAME_SIZE];
 } pod_entry_pod2_t;
+```
+
+**POD2 file structure**
+
+```c
+typedef struct pod_file_pod2_s {
+    pod_header_pod2_t header;
+    pod_entry_pod2_t entries[header.file_count];
+    char* filenames;
+    uint8_t* entry_data;
+} pod_file_pod2_t;
 ```
