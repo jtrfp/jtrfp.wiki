@@ -13,6 +13,8 @@ POD2 files are simple container files housing other files like textures or model
 
 See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod2Loader.java) for details.
 
+## Structure
+
 ```c
 /* 96 bytes */
 typedef struct pod_header_pod2_s {
@@ -34,7 +36,6 @@ typedef struct pod_entry_pod2_s {
 } pod_entry_pod2_t;
 ```
 
-**POD2 file structure**
 
 ```c
 typedef struct pod_file_pod2_s {
