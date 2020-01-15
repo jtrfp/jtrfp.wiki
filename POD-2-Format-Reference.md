@@ -45,3 +45,6 @@ typedef struct pod_file_pod2_s {
     uint8_t* entry_data;
 } pod_file_pod2_t;
 ```
+Nocturne seems to contain two different variants of POD2
+with different data layout and checksum format ADLER and
+FLETCHER.
