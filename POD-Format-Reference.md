@@ -46,11 +46,12 @@ enum pod_string_size = {
 enum pod_checksum_type = { 
     POD_CHECKSUM_FLETCHER=0,
     POD_CHECKSUM_ADLER=1,
-    POD_CHECKSUM_TYPE_SIZE=2,
+    POD_CHECKSUM_INTERNET=2,
+    POD_CHECKSUM_TYPE_SIZE=3,
 };
 
 char POD_CHECKSUM_IDENT[POD_CHECKSUM_TYPE_SIZE][POD_STRING_32] = {
-    "fletch", "mark",
+    "fletch", "mark", "jeffm",
 };
 
 ```
