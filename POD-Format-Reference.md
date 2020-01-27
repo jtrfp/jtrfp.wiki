@@ -55,6 +55,9 @@ char POD_CHECKSUM_IDENT[POD_CHECKSUM_TYPE_SIZE][POD_STRING_32] = {
 };
 
 ```
+* [Fletcher's checksum algorithm](https://en.wikipedia.org/wiki/Fletcher%27s_checksum)
+* [Adler-32 checksum algorithm](https://en.wikipedia.org/wiki/Adler-32)
+* [OpenHIP internet checksum algorithm](https://github.com/rektide/openhip/blob/master/src/include/win32/checksum.h)
 ## Status
 
 **TODO**
