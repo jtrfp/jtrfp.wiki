@@ -38,11 +38,11 @@ typedef struct pod_entry_pod2_s {
 ```c
 typedef struct pod_path_entry_pod2_s {
    pod_char_t ident[POD_STRING_32];
-   pod_number_t timestamp;
-   pod_number_t checksum;
+   pod_number_t ident_checksum;
+   pod_number_t ident_flags;
    pod_char_t path[POD_STRING_264];
-   pod_number_t timestamp;
-   pod_number_t checksum;
+   pod_number_t path_checksum;
+   pod_number_t path_flags;
 } pod_path_entry_pod2_t;
 ```
 
