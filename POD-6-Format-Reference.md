@@ -21,8 +21,7 @@ The file starts with a *header block* of 20 bytes size.
 
 ```c
 /* POD6 header data structure */
-typedef struct pod_header_pod6_s
-{
+typedef struct pod_header_pod6_s {
         pod_char_t ident[POD_HEADER_IDENT_SIZE];
         pod_number_t file_count;
         pod_number_t version;
