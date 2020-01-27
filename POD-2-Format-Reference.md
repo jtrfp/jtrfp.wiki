@@ -35,7 +35,16 @@ typedef struct pod_entry_pod2_s {
     pod_number_t checksum;
 } pod_entry_pod2_t;
 ```
-
+```c
+typedef struct pod_checksum_pod2_s {
+   pod_char_t ident[POD_STRING_32];
+   pod_number_t timestamp;
+   pod_number_t checksum;
+   pod_char_t path[POD_STRING_264];
+   pod_number_t timestamp;
+   pod_number_t checksum;
+}
+```
 
 ```c
 typedef struct pod_file_pod2_s {
@@ -43,6 +52,8 @@ typedef struct pod_file_pod2_s {
     pod_entry_pod2_t entries[header.file_count];
     char* filenames;
     uint8_t* entry_data;
+    pod_entry
+
 } pod_file_pod2_t;
 ```
 Nocturne seems to contain two different variants of POD2
