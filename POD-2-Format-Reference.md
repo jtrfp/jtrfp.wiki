@@ -36,8 +36,23 @@ typedef struct pod_entry_pod2_s {
 } pod_entry_pod2_t;
 ```
 ```c
+enum pod_checksum_type = { 
+    POD_CHECKSUM_FLETCHER=0,
+    POD_CHECKSUM_ADLER=1,
+    POD_CHECKSUM_INTERNET=2,
+    POD_CHECKSUM_TYPE_SIZE=3,
+};
+
+char POD_CHECKSUM_IDENT[POD_CHECKSUM_TYPE_SIZE][POD_STRING_32] = {
+    "fletch", "mark", "jeffm",
+};
+
 typedef struct pod_audit_entry_pod2_s {
-   /* one of "mark", "fletch" or "jeffm" */
+   /* checksum algorithm ident string is one of: 
+    * POD_CHECKSUM_IDENT[POD_CHECKSUM_FLETCHER],
+    * POD_CHECKSUM_IDENT[POD_CHECKSUM_ADLER],
+    * POD_CHECKSUM_IDENT[POD_CHECKSUM_INTERNET],
+    */
    pod_char_t ident[POD_STRING_32];
    pod_number_t ident_checksum;
    pod_number_t ident_flags;
