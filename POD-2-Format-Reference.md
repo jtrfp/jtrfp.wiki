@@ -36,25 +36,23 @@ typedef struct pod_entry_pod2_s {
 } pod_entry_pod2_t;
 ```
 ```c
-typedef struct pod_path_entry_pod2_s {
+typedef struct pod_audit_entry_pod2_s {
+   /* one of "mark", "fletch" or "jeffm" */
    pod_char_t ident[POD_STRING_32];
    pod_number_t ident_checksum;
    pod_number_t ident_flags;
    pod_char_t path[POD_STRING_264];
    pod_number_t path_checksum;
    pod_number_t path_flags;
-} pod_path_entry_pod2_t;
+} pod_audit_entry_pod2_t;
 ```
 
 ```c
 typedef struct pod_file_pod2_s {
     pod_header_pod2_t header;
     pod_entry_pod2_t entries[header.file_count];
-    char* path_index;
-    uint8_t* entry_data;
-    pod_path_entry_pod2_t path_entry[header.file_count];
+    pod_char_t* path_data;
+    pod_byte_t* entry_data;
+    pod_audit_entry_pod2_t audit_entries[header.audit_file_count];
 } pod_file_pod2_t;
 ```
-Nocturne seems to contain two different variants of POD2
-with different data layout and checksum format ADLER and
-FLETCHER.
