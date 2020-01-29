@@ -102,6 +102,8 @@ typedef enum pod_filename_length_e
    POD_STRING_80  =  80,
    POD_STRING_128 = 128, 
    POD_STRING_256 = 256,
+   POD_STRING_264 = 264,
+   POD_STRING_SIZE = 6,
 } pod_filename_length_t;
 
 pod_filename_length_t POD_FILENAME_LENGTH;
@@ -112,7 +114,8 @@ size_t pod_strlen_min(size_t len)
                 len <= POD_STRING_64  ? POD_STRING_64  :
                 len <= POD_STRING_80  ? POD_STRING_80  :
                 len <= POD_STRING_128 ? POD_STRING_128 :
-                                        POD_STRING_256);
+                len <= POD_STRING_256 ? POD_STRING_256 :
+                                        POD_STRING_264);
 }
 
 
