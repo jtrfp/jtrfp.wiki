@@ -36,29 +36,19 @@ typedef struct pod_entry_pod2_s {
 } pod_entry_pod2_t;
 ```
 ```c
-enum pod_checksum_type = { 
-    POD_CHECKSUM_FLETCHER=0,
-    POD_CHECKSUM_ADLER=1,
-    POD_CHECKSUM_INTERNET=2,
-    POD_CHECKSUM_TYPE_SIZE=3,
-};
-
-char POD_CHECKSUM_IDENT[POD_CHECKSUM_TYPE_SIZE][POD_STRING_32] = {
-    "fletch", "mark", "jeffm",
+enum pod_audit_entry_pod2_action = { 
+    POD2_AUDIT_ACTION_ADD=0x0000,
+    POD2_AUDIT_ACTION_CHANGE=0x2000,
+    POD2_AUDIT_ACTION_SIZE=2,
 };
 
 typedef struct pod_audit_entry_pod2_s {
-   /* checksum algorithm ident string is one of: 
-    * POD_CHECKSUM_IDENT[POD_CHECKSUM_FLETCHER],
-    * POD_CHECKSUM_IDENT[POD_CHECKSUM_ADLER],
-    * POD_CHECKSUM_IDENT[POD_CHECKSUM_INTERNET],
-    */
-   pod_char_t ident[POD_STRING_32];
-   pod_number_t ident_checksum;
-   pod_number_t ident_flags;
+   pod_char_t user[POD_STRING_32];
+   pod_number_t user_checksum;
+   pod_number_t user_action;
    pod_char_t path[POD_STRING_264];
    pod_number_t path_checksum;
-   pod_number_t path_flags;
+   pod_number_t path_action;
 } pod_audit_entry_pod2_t;
 ```
 
@@ -68,6 +58,6 @@ typedef struct pod_file_pod2_s {
     pod_entry_pod2_t entries[header.file_count];
     pod_char_t* path_data;
     pod_byte_t* entry_data;
-    pod_audit_entry_pod2_t audit_entries[header.audit_file_count];
+    pod_audit_entry_pod2_t audit_trail[header.audit_file_count];
 } pod_file_pod2_t;
 ```
