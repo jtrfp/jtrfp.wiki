@@ -37,10 +37,10 @@ typedef struct pod_entry_pod2_s {
 ```
 ```c
 enum pod_audit_entry_pod2_action = { 
-    POD2_AUDIT_ACTION_ADD   =0x00000000,
-    POD2_AUDIT_ACTION_REMOVE=0x01000000,
-    POD2_AUDIT_ACTION_CHANGE=0x02000000,
-    POD2_AUDIT_ACTION_SIZE=3,
+    POD2_AUDIT_ACTION_ADD    = 0,
+    POD2_AUDIT_ACTION_REMOVE = 1,
+    POD2_AUDIT_ACTION_CHANGE = 2,
+    POD2_AUDIT_ACTION_SIZE   = 3,
 };
 
 typedef struct pod_audit_entry_pod2_s {
