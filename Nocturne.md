@@ -4,7 +4,10 @@
 
 Nocturne uses the [[POD2 file format|Pod 2 Format Reference]] to store its data.
 
-It furthermore uses following file formats within the POD files:
+Use [Nocturne Editor](https://www.moddb.com/downloads/nocturne-editor) to view
+and modify POD2 files.
+
+It furthermore uses the following file formats within the POD files:
 
  * [[ACT|Act Format Reference]]
  * ANI
