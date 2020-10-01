@@ -17,7 +17,7 @@ There are various versions of the POD files. There are not compatible with each 
 typedef uint32_t                             pod_number_t
 typedef int8_t                               pod_char_t
 typedef uint8_t                              pod_byte_t
-typedef time_t                               pod_time_t
+typedef time32_t                             pod_time_t
 /* constants common to all POD file formats                              */
 #define POD_NUMBER_SIZE                      (sizeof(pod_number_t))
 #define POD_CHAR_SIZE                        (sizeof(pod_char_t))
