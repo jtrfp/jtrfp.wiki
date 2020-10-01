@@ -48,21 +48,7 @@ typedef enum pod_string_size_e = {
     POD_STRING_SIZE=6,
 } pod_string_size_t;
 
-typedfe enum pod_checksum_type_e = { 
-    POD_CHECKSUM_FLETCHER=0,
-    POD_CHECKSUM_ADLER=1,
-    POD_CHECKSUM_INTERNET=2,
-    POD_CHECKSUM_TYPE_SIZE=3,
-} pod_checksum_type_t;
-
-char POD_CHECKSUM_IDENT[POD_CHECKSUM_TYPE_SIZE][POD_STRING_32] = {
-    "fletch", "mark", "jeffm",
-};
-
 ```
-* [Fletcher's checksum algorithm](https://en.wikipedia.org/wiki/Fletcher%27s_checksum)
-* [Adler-32 checksum algorithm](https://en.wikipedia.org/wiki/Adler-32)
-* [OpenHIP internet checksum algorithm](https://github.com/rektide/openhip/blob/master/src/include/win32/checksum.h)
 ## Status
 
 **TODO**
