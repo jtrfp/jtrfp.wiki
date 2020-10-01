@@ -17,10 +17,12 @@ There are various versions of the POD files. There are not compatible with each 
 typedef uint32_t                             pod_number_t
 typedef int8_t                               pod_char_t
 typedef uint8_t                              pod_byte_t
+typedef time_t                               pod_time_t
 /* constants common to all POD file formats                              */
 #define POD_NUMBER_SIZE                      (sizeof(pod_number_t))
 #define POD_CHAR_SIZE                        (sizeof(pod_char_t))
 #define POD_BYTE_SIZE                        (sizeof(pod_byte_t))
+#define POD_TIME_SIZE                        (sizeof(pod_time_t))
 #define POD_COMMENT_SIZE                     (80)
 #define EPD_COMMENT_SIZE                     (256)
 #define POD_HEADER_CHECKSUM_DEFAULT          0x44424247
