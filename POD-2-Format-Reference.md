@@ -44,11 +44,11 @@ enum pod_audit_entry_pod2_action = {
 };
 
 typedef struct pod_audit_entry_pod2_s {
-   pod_char_t user[POD_STRING_32];
-   pod_number_t user_checksum;
+   pod_char_t   user[POD_STRING_32];
+   pod_time_t   user_timestamp;
    pod_number_t user_action;
-   pod_char_t path[POD_STRING_264];
-   pod_number_t path_checksum;
+   pod_char_t   path[POD_STRING_264];
+   pod_time_t   path_timestamp;
    pod_number_t path_action;
 } pod_audit_entry_pod2_t;
 ```
