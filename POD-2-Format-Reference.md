@@ -13,7 +13,7 @@ POD2 files are simple container files housing other files like textures or model
 
 Checksum algorithm used in POD2 files is CRC-CCITT32 with initial crc value of 0xFFFFFFFF
 
-See [CRC-CCITT32](http://www.mrob.com/pub/comp/crc-all.html) for checksum algorithm used.
+See [A Collection of 32-bit CRC Tables and Algorithms](http://www.mrob.com/pub/comp/crc-all.html) for checksum algorithm used.
 
 [QuickBMS CRC](https://aluigi.altervista.org/bms/quickbms_crc_engine.txt) requires setting crc type to 2.
 
