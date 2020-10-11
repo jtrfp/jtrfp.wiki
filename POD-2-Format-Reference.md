@@ -97,13 +97,13 @@ static uint32_t crctab[256] = {
 
 #define POD2_CCITT32_CRC_SEED 0xFFFFFFFF
 
-pod_number_t ccitt32_crc(pod_number_t seed, pod_byte_t* data, pod_number_t size)
+pod_number_t ccitt32_crc(pod_number_t crc_init, pod_byte_t* data, pod_size_t size)
 {
     #define M1 0xffffff
     #define M2 0xffffff00
-    register pod_number_t crc = seed;
+    register pod_number_t crc = crc_init;
     register pod_byte_t *c = data;
-    register int i = size;
+    register pod_size_t i = size;
 
     while(i--)
     {
