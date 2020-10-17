@@ -51,7 +51,7 @@ typedef enum pod_string_size_e = {
 ```
 ## Status
 
-POD2 checksum is based on CCITT32-CRC[url]http:http://www.mrob.com/pub/comp/crc-all.html[/url] algorithm.
+POD2 checksum is based on [CCITT32-CRC](http://www.mrob.com/pub/comp/crc-all.html) algorithm.
 
 **TODO**
 
