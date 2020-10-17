@@ -126,9 +126,9 @@ typedef struct pod_header_pod2_s {
 
 ```c
 typedef struct pod_entry_pod2_s {
-    pod_number_t path_offset;
+    pod_number_t path_offset; /* relative to end of file->entries */
     pod_number_t size;
-    pod_number_t offset;
+    pod_number_t offset; /* relative to start of file */
     pod_number_t timestamp;
     pod_number_t checksum;
 } pod_entry_pod2_t;
