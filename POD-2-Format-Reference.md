@@ -117,7 +117,7 @@ pod_number_t ccitt32_crc(pod_number_t crc_init, pod_byte_t* data, pod_size_t siz
 /* 96 bytes */
 typedef struct pod_header_pod2_s {
     pod_char_t   ident[POD_IDENT_SIZE]; /* always POD2 */
-    pod_number_t checksum;
+    pod_number_t checksum; /* covering data starting after header->checksum */
     pod_char_t   comment[POD_COMMENT_SIZE];
     pod_number_t file_count;
     pod_number_t audit_file_count;
