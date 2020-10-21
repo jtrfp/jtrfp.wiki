@@ -51,8 +51,20 @@ typedef enum pod_string_size_e = {
 ```
 ## Status
 
-POD2 checksum is based on [CCITT32-CRC](http://www.mrob.com/pub/comp/crc-all.html) algorithm.
+[[POD1|Pod-1-Format-Reference]] format already well known and documented
+
+[[POD2|Pod-2-Format-Reference]] format completely analyzed and structure documented in C pseudo code
+
+[[POD3|Pod-3-Format-Reference]] format missing compression algorithms 
+
+[[POD4|Pod-4-Format-Reference]] format missing compression algorithms
+
+[[POD5|Pod-5-Format-Reference]] format missing compression algorithms
+
+[[POD6|Pod-6-Format-Reference]] format missing compression algorithms
+
+[[EPD|Epd-Format-Reference]] format already well known documented
 
 **TODO**
 
-Identify POD2 audit trail data[16] relation to POD2_AUDIT_ACTION
+Identify compression algorithms used in POD files.
