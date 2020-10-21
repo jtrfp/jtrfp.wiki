@@ -63,7 +63,7 @@ typedef enum pod_string_size_e = {
 
 [[POD6|Pod-6-Format-Reference]] format missing compression algorithms
 
-[[EPD|Epd-Format-Reference]] format already well known documented
+[[EPD|Epd-Format-Reference]] format already well known and documented
 
 **TODO**
 
