@@ -135,9 +135,9 @@ typedef struct pod_entry_pod2_s {
 ```
 ```c
 enum pod_audit_entry_pod2_action = { 
-    POD2_AUDIT_ACTION_ADD    = 0,
-    POD2_AUDIT_ACTION_REMOVE = 1,
-    POD2_AUDIT_ACTION_CHANGE = 2,
+    POD2_AUDIT_ACTION_ADD    = 0, /* new_data */
+    POD2_AUDIT_ACTION_REMOVE = 1, /* old_data */
+    POD2_AUDIT_ACTION_CHANGE = 2, /* old_data / new_data */
     POD2_AUDIT_ACTION_SIZE   = 3,
 };
 
@@ -146,7 +146,8 @@ typedef struct pod_audit_entry_pod2_s {
    pod_time_t   timestamp;
    pod_number_t action;
    pod_char_t   path[POD_STRING_256];
-   pod_byte_t   data[16];
+   pod_byte_t   old_data[8];
+   pod_byte_t   new_data[8];
 } pod_audit_entry_pod2_t;
 ```
 
