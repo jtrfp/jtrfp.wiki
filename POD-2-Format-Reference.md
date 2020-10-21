@@ -146,8 +146,10 @@ typedef struct pod_audit_entry_pod2_s {
    pod_time_t   timestamp;
    pod_number_t action;
    pod_char_t   path[POD_STRING_256];
-   pod_byte_t   old_data[8];
-   pod_byte_t   new_data[8];
+   pod_time_t   old_timestamp;
+   pod_number_t old_size;
+   pod_time_t   new_timestamp;
+   pod_number_t new_size;
 } pod_audit_entry_pod2_t;
 ```
 
