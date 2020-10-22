@@ -18,6 +18,7 @@ typedef uint32_t                             pod_number_t
 typedef int8_t                               pod_char_t
 typedef uint8_t                              pod_byte_t
 typedef __time32_t                           pod_time_t
+typedef pod_char_t*                          pod_string_t
 /* constants common to all POD file formats                              */
 #define POD_NUMBER_SIZE                      (sizeof(pod_number_t))
 #define POD_CHAR_SIZE                        (sizeof(pod_char_t))
@@ -31,7 +32,7 @@ typedef __time32_t                           pod_time_t
 #define POD_HEADER_UNKNOWN10C_DEFAULT        0x58585858
 #define POD_IDENT_SIZE                       POD_NUMBER_SIZE
 
-char* pod_ctime(pod_time_t* time32)
+pod_string_t pod_ctime(pod_time_t* time32)
 {
 	struct tm tm;
 	errno_t ret = _localtime32_s(&tm, time32);
