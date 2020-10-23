@@ -42,7 +42,9 @@ pod_string_t pod_ctime(pod_time_t* time32)
 		return 0;
 	}
 	__time64_t time64 = _mktime64(&tm);
-	return _ctime64(&time64);	
+        pod_string_t str = _ctime64(&time64);
+        str[strcspn ( str, "\n" )] = '\0';
+	return str;
 }
 
 typedef enum pod_ident_type_e = {
