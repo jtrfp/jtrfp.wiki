@@ -2,13 +2,11 @@
 
 POD files are simple container files housing other files like textures or models. File extension is _pod_.
 
-There are various versions of the POD files. There are not compatible with each other. Each version can be identified by the first 4 bytes of the file.
-
 Algorithms used are CRC-CCITT32 and ZIP deflate available at:
   * [libzip - http://github.com/nih-at/libzip/](http://github.com/nih-at/libzip/)
   * [libcrc - http://github.com/lammertb/libcrc/](http://github.com/lammertb/libcrc/)
 
-
+There are various versions of the POD files. There are not compatible with each other. Each version can be identified by the first 4 bytes of the file.
   * file starts with *POD6* see [[POD6|Pod-6-Format-Reference]]
   * file starts with *POD5* see [[POD5|Pod-5-Format-Reference]]
   * file starts with *POD4* see [[POD4|Pod-4-Format-Reference]]
