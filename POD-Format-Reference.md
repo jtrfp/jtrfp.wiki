@@ -31,22 +31,41 @@ typedef pod_char_t*                          pod_string_t
 #define POD_ENTRY_TIMESTAMP_DEFAULT          0x42494720
 #define POD_HEADER_UNKNOWN10C_DEFAULT        0x58585858
 #define POD_IDENT_SIZE                       POD_NUMBER_SIZE
+```
 
-pod_string_t pod_ctime(pod_time_t* time32)
-{
-	struct tm tm;
-	errno_t ret = _localtime32_s(&tm, time32);
-	if(ret != 0)
-	{
-		fprintf(stderr, "%s\n", strerror(ret));
-		return 0;
-	}
-	__time64_t time64 = _mktime64(&tm);
-        pod_string_t str = _ctime64(&time64);
-        str[strcspn ( str, "\n" )] = '\0';
-	return str;
+```c
+/* time_t convert functions */ 
+time_t pod_time32_to_time(pod_time32_t t32) 
+{ 
+        return((time_t)t32); 
+} 
+ 
+time_t pod_time64_to_time(pod_time64_t t64) 
+{ 
+        return((time_t)t64); 
+} 
+pod_time32_t pod_time_to_time32(time_t t) 
+{ 
+        return((pod_time32_t)t); 
+} 
+ 
+pod_time64_t pod_time_to_time64(time_t t) 
+{ 
+        return((pod_time64_t)t); 
+} 
+ 
+pod_string_t pod_ctime(pod_time_t* time32) 
+{ 
+        time_t time = pod_time32_to_time(*time32); 
+ 
+        char* str = ctime(&time); 
+        str[strcspn(str, "\n")] = '\0'; 
+ 
+        return  str; 
 }
+```
 
+```c
 typedef enum pod_ident_type_e = {
     POD1 = 0, POD2, POD3, POD4, POD5, POD6, EPD,
     POD_IDENT_TYPE_SIZE,
