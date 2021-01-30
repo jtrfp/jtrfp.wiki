@@ -71,16 +71,16 @@ typedef enum pod_string_size_e = {
 
 [[POD2|Pod-2-Format-Reference]] format completely analyzed and structure documented in C pseudo code
 
-[[POD3|Pod-3-Format-Reference]] format missing compression algorithms 
+[[POD3|Pod-3-Format-Reference]] format doc is missing two pod_number_t fields 
 
-[[POD4|Pod-4-Format-Reference]] format missing compression algorithms
+[[POD4|Pod-4-Format-Reference]] format doc is missing two pod_number_t fields
 
-[[POD5|Pod-5-Format-Reference]] format missing compression algorithms
+[[POD5|Pod-5-Format-Reference]] format doc is missing two pod_number_t fields
 
-[[POD6|Pod-6-Format-Reference]] format missing compression algorithms
+[[POD6|Pod-6-Format-Reference]] format doc is missing two pod_number_t fields
 
 [[EPD|Epd-Format-Reference]] format already well known and documented
 
 **TODO**
 
-Identify compression algorithms used in POD files.
+Identify the missing two pod_number_t fields in POD3-6 header
