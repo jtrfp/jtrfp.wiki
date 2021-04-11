@@ -14,7 +14,7 @@ POD2 files are simple container files housing other files like textures or model
 Checksum algorithm used in POD2 files is CRC-CCITT32 with initial crc value of 0xFFFFFFFF
 
 See: 
-- [Libcrc - Multi platform MIT licensed CRC library in C](http://github.com/lammertb/libcrc)
+- [Libcrc - Multi platform MIT licensed CRC library in C](http://github.com/jopadan/libcrc)
 - [macutils - makecrc](http://github.com/jopadan/macutils)
 - [QuickBMS CRC](https://aluigi.altervista.org/bms/quickbms_crc_engine.txt) requires setting crc type to 2.
 
@@ -22,7 +22,10 @@ See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtr
 
 ## Structure
 ```c
-#include <libcrc/checksum.h>
+#include <checksum.h>
+
+pod_char_t* input_str = pod_file_start + 8;
+pod_size_t nbytes = pod_file_size - 8;
 
 pod_number_t crc = crc_ccitt32_ffffffff(input_str, nbytes);
 
