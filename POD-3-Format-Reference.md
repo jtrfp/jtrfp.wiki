@@ -13,6 +13,15 @@ See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtr
 ## Structure
 
 ```c
+/* POD3 audit action enum */
+enum pod_audit_entry_pod3_action_t
+{
+	POD3_AUDIT_ACTION_ADD    = 0,
+	POD3_AUDIT_ACTION_REMOVE = 1,
+	POD3_AUDIT_ACTION_CHANGE = 2,
+	POD3_AUDIT_ACTION_SIZE   = 3,
+};
+
 /* POD3 header data structure */
 typedef struct pod_header_pod3_s
 {
