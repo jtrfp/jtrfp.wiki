@@ -11,7 +11,9 @@ POD3 files are simple container files housing other files like textures or model
 See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod3Loader.java) for details.
 
 ## Structure
+
 ```c
+/* POD3 header data structure */
 typedef struct pod_header_pod3_s
 {
 	pod_char_t ident[POD_HEADER_IDENT_SIZE];
