@@ -32,4 +32,27 @@ typedef struct pod_header_pod3_s
 	pod_number_t pad120; /* 0x120 */
 	pod_number_t pad124; /* 0x124 */
 } pod_header_pod3_t;
+
+/* POD3 entry data structure */
+typedef struct pod_entry_pod3_s {
+	pod_number_t path_offset;
+	pod_number_t size;
+	pod_number_t offset;
+	pod_number_t timestamp;
+	pod_number_t checksum;
+} pod_entry_pod3_t;
+
+/* POD3 audit trail entry data structure */
+typedef struct pod_audit_entry_pod3_s
+{
+	pod_char_t user[POD_STRING_32];
+	pod_time_t timestamp;
+	pod_number_t action;
+	pod_char_t path[POD_STRING_256];
+	pod_time_t old_timestamp;
+	pod_number_t old_size;
+	pod_time_t new_timestamp;
+	pod_number_t new_size;
+} pod_audit_entry_pod3_t;
+
 ```
