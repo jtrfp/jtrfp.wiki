@@ -7,6 +7,10 @@ POD3 files are simple container files housing other files like textures or model
  * [[Fly! II|Fly 2]]
 
 ## Description
+
+See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod3Loader.java) for details.
+
+## Structure
 ```c
 typedef struct pod_header_pod3_s
 {
@@ -29,4 +33,3 @@ typedef struct pod_header_pod3_s
 	pod_number_t pad124; /* 0x124 */
 } pod_header_pod3_t;
 ```
-See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod3Loader.java) for details.
