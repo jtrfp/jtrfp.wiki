@@ -1,0 +1,32 @@
+*All information here is to my best knowledge, is is not proven by any official reference manual by [[Terminal Reality]].*
+
+POD3 files are simple container files housing other files like textures or models. File extension is _pod_.
+
+## Used in
+
+ * [[Fly! II|Fly 2]]
+
+## Description
+```c
+typedef struct pod_header_pod3_s
+{
+	pod_char_t ident[POD_HEADER_IDENT_SIZE];
+	pod_number_t checksum;
+	pod_char_t comment[POD_HEADER_COMMENT_SIZE]; 
+	pod_number_t file_count;
+	pod_number_t audit_file_count;
+	pod_number_t revision;
+	pod_number_t priority;
+	pod_char_t author[POD_HEADER_AUTHOR_SIZE];
+	pod_char_t copyright[POD_HEADER_COPYRIGHT_SIZE];
+	pod_number_t index_offset; /* 0x108 */
+	pod_number_t pad10c;       /* 0x10c */
+	pod_number_t size_index;   /* 0x110 */
+	pod_number_t neutral_element;  /* 0x00000000 */ /* 0x114 */
+	pod_number_t inverse_element;  /* 0xFFFFFFFF */ /* 0x118 */
+	pod_number_t pad11c; /* 0xFFFFFFFF 0xD4009345 0x64B5C42D 0xA1FE0F74 */
+	pod_number_t pad120; /* 0x120 */
+	pod_number_t pad124; /* 0x124 */
+} pod_header_pod3_t;
+```
+See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod3Loader.java) for details.
