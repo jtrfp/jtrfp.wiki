@@ -1,0 +1,2 @@
+===.WAV===
+Terminal Velocity and Fury3 use standard WAV format for sound effects. They are limited to 8 bits per sample.
