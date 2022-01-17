@@ -5,6 +5,7 @@
    * [[ACT|Act Format Reference]]
    * [[ANI|ANI-Format-Reference-(REWiki)]]
    * [[BIN (Pieper)|Unofficial BIN File Format]]
+   * [[DEF|DEF-Format-Reference-(REWiki)]]
    * [[EPD|Epd Format Reference]]
    * [[LTE|LTE-Format-Reference-(REWiki)]]
    * [[LVL|LVL-Format-Reference-(REWiki)]]
