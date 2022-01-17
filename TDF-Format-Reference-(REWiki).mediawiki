@@ -1,0 +1,21 @@
+===.TDF===
+These files specify where tunnel entrances and exits are placed on the terrain along other tunnel properties. They are present in Terminal Velocity and Fury3. The very first number gives the number of tunnels in the level. Each tunnel definition has the following format:
+<pre>
+tunnel filename (LVL)
+entrance_x,entrance_y,entrance_z
+exit_x,exit_y,exit_z
+entrance logic
+<unused line>
+entrance terrain texture
+exit logic
+<unused line>
+exit terrain texture
+chamber exit
+</pre> 
+The '''entrance and exit vectors''' are self explanatory. Only the X and Z components need to be specified because the engine automatically sets the correct high value (Y-axis) according to the terrain surface normal. The '''entrance terrain texture''' is placed on the terrain square nearest to the entrance vector. It replaces the texture that was originally underneath it. The same rules apply for the exit. The '''entrance/exit logic''' determines the appearance of the tunnel in the map:
+
+'''[0]:''' the tunnel is not visible but can be entered. This is sometimes used for hidden tunnel exits. A hidden tunnel entrance is never used in Terminal Velocity but the engine supports it. 
+'''[1]:''' the tunnel is always visible and can be entered anytime.
+'''[2]:''' the tunnel is always visible except when a boss fight takes place. This is used to prevent the player from escaping the boss's chamber before the fight is over. This can cause some unintended "navigation behavior". See the NAV section below.
+
+If '''chamber exit''' is set to '''1''', the tunnel ends in a chamber. These are internally created by mirroring the heightmap at the cloud plane so the mirrored terrain appears instead of the sky. The fog effect is not supported while in "chamber mode".
