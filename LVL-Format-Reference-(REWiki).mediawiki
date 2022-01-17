@@ -1,5 +1,5 @@
 ===.LVL===
-This are the level files, one for each level and tunnel. They contain a list of files which define the level, type of the level and a few lighting parameters. LVL has the following format:
+These are the level files in Terminal Velocity and Fury3, one for each level and tunnel. They contain a list of files which define the level, type of the level and a few lighting parameters. LVL has the following format:
 <pre>
 level type			
 briefing text (TXT)
