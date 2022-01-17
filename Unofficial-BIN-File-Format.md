@@ -10,7 +10,7 @@
 
 *Revision history*:
  
- * **In bold**: Any additions after 1999-11-27 by Stefan Teitge and Chuck Ritola
+ * **In bold**: Any additions after 1999-11-27 by Stefan Teitge and Chuck Ritola, or taken from REWiki where noted
  * 1999-11-27 v1.1 - Added Fly! to the list of games using BIN models; changed Texture Block struct in 3.6.1 (now 16-byte string instead of 12-byte string + 4-byte unknown value); added the Face Type 0x34 in 3.8.1 (thanks to Guitar Bill for the infos!). Revised my "educated" guess in 3.7.1. Some other minor corrections.
  * 1999-11-21 v1.0 - Put all the info from my old and unstructured "BIN File Format.txt" and "animated bin.txt" and the ReadBIN()-Function of BINedit together.
 
@@ -62,7 +62,7 @@ Following the ID number are 16 bytes (four 4 byte values) of a header structure.
 struct binheader {
 	int bin_scale;
 	int bin_unknown1;	// usually 0x2
-	int bin_unknown2;	// usually 0x0
+	int bin_unknown2;	// usually 0x0. Apparently vertex index offset (see below)
 	int bin_vert_num;
 };
 ```
@@ -78,6 +78,8 @@ Example:
 00 00 00 00 - unknown
 00 01 00 00 - 0x100 (=256) vertices
 ```
+REWiki: The second unknown value in the BIN header is added to the vertex index (for whatever reason) so when a face block refers to a vertex index, that value is added to it. I found that ONLY in
+one single file, namely TARGET.BIN, which is the cross hair.
 
 ### 3.3 Vertex coordinates
 
@@ -141,6 +143,12 @@ The three values are the x-, y-, and z-component of the normal vector of the ver
 #### 3.5.3 Block 0x17 (Hellbender, unknown)
 
 This block_id is followed by 8 bytes (probably two four-byte values) of unknown purpose.
+
+REWiki: Precedes a set of 0x18 faces. The second value always equals number of vertices in BIN header. ONLY when this block is present, all following 0x18 faces are rendered correctly!  
+<pre>
+zero	
+num_verts
+</pre>
 
 ### 3.6 Texture blocks (0x0D, 0x1D)
 
@@ -207,7 +215,7 @@ This is just an educated guess, but if I had to store a RGB color value in the c
 
 Those Face Blocks (except for 0x19) all use an identical structure and thus can be handled in the same way. It is important to store the block_id (the block_ids of Face Blocks are also called "Face Types" by BINedit)  itself, too, because it affects the way the face is displayed in MTM, Hellbender, CPR or Fly!:
 
-    * 0x0E - unknown
+    * 0x0E - (REWiki) Seems to be used only for very simple objects like boxes, spheres, pyramids and convex objects in general because those polygons are not z-sorted. When more complex models are rendered with 0x0E faces, they suffer from heavy z-sorting errors. In that case, face type 0x18 is the way to go.
     * 0x11 - color #0 in texture is transparent in MTM1, strange effects in MTM2
     * 0x18 - color #0 not transparent (most common MTM1 and MTM2 face type)
     * 0x29 - MTM2 shiny texture, color #0 not transparent (used, for example, for the trucks)
@@ -248,7 +256,23 @@ Vb_vertex_index is an index into the Vertex Coordinates at the beginning of the 
 
 The two vb_tex_coord values map the vertices of the face to the texture. They are both in the range of 0x0 to 0xFF00, with u=0x0, v=0x0 being the upper left corner of the texture, and u=0xFF00, v=0xFF00 being the lower right corner.
 
-#### 3.8.2 Block 0x19, **0x05**
+#### Block 0x04 (REWiki)
+Texture coordinates. Only found in sprites and always before 0x0F. Responsible to make a polygon face the camera.
+<pre>
+ zero
+ num_verts
+ texcoord1_u
+ texcoord1_v
+ texcoord2_u
+ texcoord2_v
+ texcoord3_u
+ texcoord3_v
+(texcoord4_u)	
+(texcoord4_v)
+</pre>
+
+
+#### 3.8.2 Block 0x19, **0x05**, 0x0F
 
 (Thanks to GuitarBill for the info on 0x0A and 0x19!)
 
@@ -271,6 +295,24 @@ int vb19_vertex_index;
 ```
 **Block 0x05's struct is identical to that of 0x19, however vertex indices are offset by the value stored in the model's bin_unknown2. To get the real index, subtract bin_unknown2 from the vertex index.**
 
+#### Block 0x0F (REWiki)
+Like 0x19 but ONLY found in sprites. Unlike other face types, the dot product is always zero.
+
+#### Block 0x1F (REWiki)
+Vertex color. This block uses palette indexes instead of RGB triples. Just like 0x06, it's ONLY used in the 4 laser BINs found in Terminal Velocity and Fury3.
+<pre>
+zero
+num_verts
+pal_idx[0]
+pal_idx[1]
+pal_idx[2]
+...
+pal_idx[num_verts-1]
+</pre>
+
+#### Block 0x06 (REWiki)
+Like 0x19 but follows always after 0x1F and is needed to interpolate the color indexes between vertices as defined in the preceding 0x1F block. Found only in four BINs, which are the red, green, blue and pink rectangular lasers. Note: The indexes are interpolated, NOT the colors.
+
 ### 3.9 Rotor Block 0x02
 
 ![Helicopter](images/helicopter.png)
@@ -291,6 +333,8 @@ int vb19_vertex_index;
 ### 3.11 Block 0x0C
 
 **The length of this block is 24 byte. Found in MTM1 _heli.bin_ and TV _models\helicopt.bin_**
+
+REWiki: That's a weird one, only found in MISSILE, RADAR and HELICOPT [in Terminal Velocity and Fury3]. In the first two cases, there are blocks after an "end of model" marker (0x00). When one or more 0x0C blocks are defined, it means that so many 0x00 blocks have to be skipped when encountered to read the next set of blocks. For example, MISSILE.BIN has 4 0x0C blocks defined at the beginning. At offset 1656 there's the first out of 4 0x00 blocks which are NOT the end of file but have to be skipped in order to read the next block (0x0D in that case). But that does not apply to HELICOPT.BIN because it's the last block in the BIN, that would mean you read past the real EoF when applying above rule!
 
 ### 3.12 Block 0x00
 
