@@ -1,0 +1,12 @@
+===.ANI===
+These files are used in Terminal Velocity and Fury3 to create continuous animation cycles for terrain and tunnel textures in combination with TEX files. It is never used in Terminal Velocity but the engine supports it. There seems to be a bug in the engine that stops all terrain texture animations after exiting a tunnel. The first number gives the number of animations. Every animation has the following format:
+<pre>
+reference name
+frames, speed
+frame#1
+frame#2
+frame#3
+frame#4
+...
+</pre>
+The '''reference name''' must be identical to the name in the TEX file. It's case sensitive! The '''speed''' value controls the frame rate of the animation. 65536 means 1 frame per second. Lower value means faster animation. Only 8 frames are supported for each animation. When adding more frames, a 9th frame with random RAM data is shown, all other frames are ignored.
