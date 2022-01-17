@@ -1,0 +1,22 @@
+===.PUP===
+This defines where powerups are placed on the terrain and in tunnels. Used in Terminal Velocity and Fury3. Not to be confused with the powerups which appear after blowing stuff up! The first number gives the number of list entries. Every entry has the format:
+<pre>
+x_pos, y_pos, z_pos, powerup
+</pre>
+12 powerups are available (in the following order):
+<pre>
+0 - RTL
+1 - PAC
+2 - ION
+3 - MAM
+4 - SAD
+5 - SWT
+6 - Shields restored
+7 - Invisibility
+8 - Invincibility
+9 - DAM
+10 - Afterburner 
+11 - Power core
+12 - Random (not supported in Terminal Velocity, but Fury³)
+</pre>
+All powerups re-appear after entering/exiting a tunnel.
