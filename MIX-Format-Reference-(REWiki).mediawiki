@@ -1,0 +1,2 @@
+===.MIX===
+Color tables where every color is linearly blended with every other. Used in Terminal Velocity and Fury3. They're used for semi-transparent effects such as shadow mapping, smoke trails, force fields in tunnels, the red screen when the player is hit and the main menu panel. If a MAP or MIX file is not present, the game generates them when needed.
