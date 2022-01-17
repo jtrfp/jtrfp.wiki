@@ -12,6 +12,7 @@
    * [[MAP|MAP-Format-Reference-(REWiki)]]
    * [[NAV|NAV-Format-Reference-(REWiki)]]
    * [[MIX|MIX-Format-Reference-(REWiki)]]
+   * [[MOD|MOD-Format-Reference]]
    * [[POD|Pod Format Reference]]
    * [[POD1 (Pieper)|Unofficial Pod File Format]]
    * [[POD1 (Teitge)|POD 1 Format Reference]]
