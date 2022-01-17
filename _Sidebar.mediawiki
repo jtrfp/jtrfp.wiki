@@ -3,6 +3,7 @@
  * [[Home]]
  * [[File Formats]]
    * [[ACT|Act Format Reference]]
+   * [[ANI|ANI-Format-Reference-(REWiki)]]
    * [[BIN (Pieper)|Unofficial BIN File Format]]
    * [[EPD|Epd Format Reference]]
    * [[LTE|LTE-Format-Reference-(REWiki)]]
