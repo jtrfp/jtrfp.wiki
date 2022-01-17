@@ -1,0 +1,2 @@
+===.LTE===
+These "light tables" are used in Terminal Velocity and Fury3 to tell the engine what colors are affected by lighting. 16 "brightness steps" are defined for all 256 colors. Colors affected by light have a gradient to black. This way, specified colors are rendered with full brightness even if the ambient light is zero. Often used for light textures and explosion sprites. LTE files are 4096 bytes long.
