@@ -8,6 +8,7 @@
    * [[LTE|LTE-Format-Reference-(REWiki)]]
    * [[LVL|LVL-Format-Reference-(REWiki)]]
    * [[MAP|MAP-Format-Reference-(REWiki)]]
+   * [[MIX|MIX-Format-Reference-(REWiki)]]
    * [[POD|Pod Format Reference]]
    * [[POD1 (Pieper)|Unofficial Pod File Format]]
    * [[POD1 (Teitge)|POD 1 Format Reference]]
