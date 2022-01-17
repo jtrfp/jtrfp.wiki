@@ -17,6 +17,7 @@
    * [[POD4|Pod 4 Format Reference]]
    * [[POD5|Pod 5 Format Reference]]
    * [[POD6|Pod 6 Format Reference]]
+   * [[PUP|PUP-Format-Reference-(REWiki)]]
    * [[RAW|Raw Format Reference]]
    * [[SIT|Sit Format Reference]]
    * [[TRK|TRK Format Reference]]
