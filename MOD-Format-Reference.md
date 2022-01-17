@@ -1,0 +1,2 @@
+===.MOD===
+Terminal Reality games use ProTracker MOD files. Only 6 channels are supported. If there are more than 6 they are ignored. Looped samples are not supported. ADSR is not supported. Pitch/playback speed it supported.
