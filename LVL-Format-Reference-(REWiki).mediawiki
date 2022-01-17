@@ -1,0 +1,33 @@
+===.LVL===
+This are the level files, one for each level and tunnel. They contain a list of files which define the level, type of the level and a few lighting parameters. LVL has the following format:
+<pre>
+level type			
+briefing text (TXT)
+heightmap (RAW)  or   tunnel segment file (TNL)
+texture placement file (CLR)	
+global palette (ACT)		
+level texture list (TEX)		
+QKE file (?)
+powerup placement file (PUP)
+texture animation file (ANI)
+tunnel definition file (TDF)
+cloud texture (RAW)
+background gradient palette (ACT)
+enemy definition + placement file (DEF)
+navigation file (NAV)
+background music (MOD)
+precalculated fog colors (FOG)
+luminance map (LTE)
+sun light direction vector
+ambient light for objects
+chamber light direction
+chamber ambient light		
+<unknown>			
+;New story stuff
+introduction video (TVI)
+level end video (TVI)
+transition video (TVI)
+mission start text (MIC) 
+mission end text (MIC)
+</pre>
+The very first number gives the level type. [4] defines a regular map, [1] defines a tunnel. The 3rd line is either a RAW heightmap (level type 4) or a tunnel segment definition (level type 1). 
