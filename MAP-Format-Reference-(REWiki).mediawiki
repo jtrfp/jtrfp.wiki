@@ -1,0 +1,2 @@
+===.MAP===
+15-bit color tables converted to 8-bit using the vga palette. Used in Terminal Velocity and Fury3. It's used only in combination with BIN files to convert a color triple to a palette index for solid-colored faces in models.
