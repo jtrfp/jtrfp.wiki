@@ -1,0 +1,12 @@
+===.VOX===
+These are the files that define a complete mission (level order). The format is as follows:
+<pre>
+num_entries
+mission_name
+level_num, stage_num, lvl_file
+level_num, stage_num, lvl_file
+level_num, stage_num, lvl_file
+...
+</pre>
+
+The '''mission_name''' is ignored by the game. It's not displayed anywhere (the mission names are hardcoded). '''level_num''' and '''stage_num''' also have no real meaning. They're only displayed at the beginning of the level (as loading screen). The only thing that really matters is the '''lvl_file''' which, of course, is the map to load. Own missions can be defined by creating a file named '''MISSION.INI''' inside the game's folder. The '''first line''' gives the number of missions followed by the '''list of mission file names'''. The extension is actually irrelevant but the game uses .VOX for mission files. Only when missions are defined that way, they appear in the game WITH the name given and can be selected. Fury 3 and [[Hellbender]] also support that method of defining own missions. There is another VOX file in the ART folder named STARS.VOX but it is redundant and can savely be ignored (and even deleted) because the distribution of the stars in the background is hardcoded anyway.
