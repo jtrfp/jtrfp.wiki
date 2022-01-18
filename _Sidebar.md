@@ -33,6 +33,7 @@
    * [[TEX|TEX Format Reference (REWiki)]]
    * [[TNL|TNL-Format-Reference-(REWiki)]]
    * [[TRK|TRK Format Reference]]
+   * [[TXT|TXT-Format-Reference-(REWiki)]]
    * [[TVI|TVI-Format-Reference-(REWiki)]]
    * [[VOX|VOX-Format-Reference-(REWiki)]]
    * [[WAV|WAV Format Reference]]
