@@ -37,3 +37,6 @@ With variables:
 ```c
 value[i][j]: index or numeric value in range [0...255]
 ```
+
+### REWiki
+This format is used for all textures in the game. No other graphic formats are used. The RAWs have no header so every texture file is assumed to be square and (of course) a power of 2. The only exceptions are the menu background graphics and the cockpit bitmap. They are 320x200. All RAWs are 8-bit. The maximum size for textures is 256^2. When using higher values, the textures simply shows the (changing) content of other RAM areas. RAWs are also used as heightmaps for terrain. The color index 0 (black) is often defined as transparent. This is used for tunnel entrances/exits and some effect animations. 
