@@ -1,0 +1,2 @@
+===.TXT===
+In Terminal Velocity and Fury3, includes the mission briefing text, showed before entering a new planet. It's more or less compatible to the standard TXT files, with one exception: the first 2 lines indicate 2 files: the planet's model file and the texture filename it should use. The rest is plain text.
