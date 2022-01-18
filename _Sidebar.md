@@ -29,6 +29,7 @@
    * [[SAV|SAV-Format-Reference-(REWiki)]]
    * [[SIT|Sit Format Reference]]
    * [[TDF|TDF-Format-Reference-(REWiki)]]
+   * [[TEX|TEX Format Reference (REWiki)]]
    * [[TNL|TNL-Format-Reference-(REWiki)]]
    * [[TRK|TRK Format Reference]]
    * [[TVI|TVI-Format-Reference-(REWiki)]]
