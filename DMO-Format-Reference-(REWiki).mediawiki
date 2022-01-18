@@ -1,0 +1,17 @@
+===.DMO===
+Demo files are short, pre-recorded gameplay sections that are loaded when the user leaves the main menu open for some time without pressing any key. The option "demos: on" must be activated for this to work. DMO has the following format:
+
+<pre>
+num_entries
+level_file
+key_event, time_offset
+x, y, z
+pitch, roll, yaw, unknown
+
+//if a key is pressed or released:
+
+key_event, time_offset
+key_number
+</pre>
+
+As long as no key is pressed, '''key_event''' is '''0''', otherwise it's '''1''' - no matter if a key is pressed or released. The '''key_number''' represents the scancode of the key that was pressed/released, starting at 0. The '''[x,y,z] vector''' is the position and the '''[pitch,roll,yaw] vector''' is the orientation of the player's ship at any given moment. Demo files can also be recorded by the user by pressing ctrl+B in the main menu. The time resolution depends on the processor speed and runs way too fast on modern CPUs. This does not only reduces the length of a recorded demo but also causes some key events to be skipped, resulting in wrong demo playback.
