@@ -1,0 +1,2 @@
+===.QKE===
+Not clear what these files are used for. Every QKE file in Terminal Velocity '''and''' Fury³ contains just a zero (as character, not binary). With one exception: The 3 QKE files for the 3rd planet of Fury³ (Ares) contain 6 blocks of data. Each entry has an identifier and two pairs of coordinates (?). [[Hellbender]] later used these files for terrain deformation, vertical box movement and switch definition.
