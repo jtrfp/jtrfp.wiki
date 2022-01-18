@@ -1,0 +1,2 @@
+===.CLR===
+These files are used in combination with TEX files. The CLRs specify one texture for every terrain square. The TEX files provide a list of textures (indexes) and the CLR map uses these indexes for texture placement. CLRs have the same size as the heightmap. Because CLR files are 8-bit there is a maximum of 256 textures per terrain, even if the TEX file holds more than 256 textures. If the CLR uses an index which is not defined in the TEX file, some other RAM data is displayed instead of the texture.
