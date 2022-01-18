@@ -1,0 +1,2 @@
+===.NDX===
+There's just one file of this type in Terminal Velocity and Fury3 (FONT.NDX) which defines the width of every character in the file "FONT.BIN" found in the startup directory. All characters are 23 pixels height. The file FONT.BIN contains the actual pixel data of the character set used in the game for the main menu and the messages in the screen center. Not to be confused with the font for the briefing text or the sector/objective/status display. That font is directly embedded into the GAME.EXE.
