@@ -1,0 +1,2 @@
+===.TEX===
+TEX files provide a list of RAW textures for 1) the terrain or 2) the tunnels, depending on the level type. The number in the first line indicates the number of textures in the list. These files are used in combination with CLR and TNL files. They take the texture indexes from the TEX file to place the corresponding texture on 1) a terrain square or 2) a tunnel's segment side.
