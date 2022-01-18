@@ -5,6 +5,7 @@
    * [[ACT|Act Format Reference]]
    * [[ANI|ANI-Format-Reference-(REWiki)]]
    * [[BIN (Pieper)|Unofficial BIN File Format]]
+   * [[CLR|CLR-Format-Reference-(REWiki)]]
    * [[DEF|DEF-Format-Reference-(REWiki)]]
    * [[FOG|FOG-Format-Reference-(REWiki)]]
    * [[DMO|DMO-Format-Reference-(REWiki)]]
