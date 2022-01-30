@@ -182,10 +182,11 @@ struct anim_texture_header {
 
 A Texture Animation is actually a slide show of textures. At_num_textures is the number of "frames" in the animation, while at_delay determines the frame rate. At_delay is calculated as 65535/frames_per_second.
 
-The anim_texture_header structure is followed by #at_num_textures filenames, all 32 byte long:
+The anim_texture_header structure is followed by #at_num_textures filenames and optional sound effect name to play when that frame is displayed, each 16 bytes long:
 
 ```c
-char at_tex_name[32];
+char at_tex_name[16];
+char at_sfx_name[16];
 ```
 
 ### 3.7 Color blocks (0x0A)
