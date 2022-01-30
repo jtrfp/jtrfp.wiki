@@ -70,6 +70,21 @@ This patch also breaks compatibility with some levels from Fury³. The game cras
 
 The reason for this is not completely clear but in all cases except Sebek there is at least one model (.BIN) file that contains at least one unsupported polygon definition (block type 0x22). The problem with Sebek is unknown. The cobra boss (cobani.bin) is causing the crash but the reason is different. Interestingly, the wireframe "effect" of the underwater domes on Tiamat are rendered correctly. The only problem with them is they are not affected by fog.
 
+## Tunnel crash in level 5-2 (LAVA.LVL)
+_WDLMaster:_ Placing objects beyond a tunnel's segments can cause a crash.
+The tunnel in 5-2 has a
+length of 20 segments (20971520 units). The .DEF places 13 objects, of
+which 4 lie beyond the max length of the tunnel. Object #9 is already 1020434
+units beyond the maximum length and #12 even 8113560 units, which are 8 unallocated
+tunnel segments. Depending on how fast you reach the exit, #9 can be seen
+popping up in front of the exit portal as it crosses the plane between the
+"void" and the last segment. This object alone does not yet crash the
+game but some of the later ones do. The actual point and the circumstances at
+which the crash EXACTLY occurs is unclear but it definitely crashes when
+objects are a certain distance away from the max tunnel length.
+
+Reducing the tunnel's segment count to low value (8) does not exacerbate the crash. It is possible that the engine allocates a minimum number of segments regardless of the specification by the .TNL file.
+
 ## More info
 
  * [Official game website](http://www.3drealms.com/tv/index.html)
