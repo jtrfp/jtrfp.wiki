@@ -13,6 +13,7 @@
  * **In bold**: Any additions after 1999-11-27 by Stefan Teitge and Chuck Ritola, or taken from REWiki where noted
  * 1999-11-27 v1.1 - Added Fly! to the list of games using BIN models; changed Texture Block struct in 3.6.1 (now 16-byte string instead of 12-byte string + 4-byte unknown value); added the Face Type 0x34 in 3.8.1 (thanks to Guitar Bill for the infos!). Revised my "educated" guess in 3.7.1. Some other minor corrections.
  * 1999-11-21 v1.0 - Put all the info from my old and unstructured "BIN File Format.txt" and "animated bin.txt" and the ReadBIN()-Function of BINedit together.
+ * 2022-01-30 - Merged information from the now-defunct REWiki and marked appropriately.
 
 ## 0. About this file
 
@@ -188,6 +189,7 @@ The anim_texture_header structure is followed by #at_num_textures filenames and 
 char at_tex_name[16];
 char at_sfx_name[16];
 ```
+(Thanks to WDLMaster for discovering the SFX name)
 
 ### 3.7 Color blocks (0x0A)
 
