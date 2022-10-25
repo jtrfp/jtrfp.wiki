@@ -4,7 +4,7 @@ EPD files are simple container files housing other files like textures or models
 
 ## Used in
 
- * [[Fly!|Fly 1]]
+ * [[Fly!|Fly!]]
 
 ## Description
 
