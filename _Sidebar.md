@@ -54,7 +54,6 @@
    * [[MTM 1|Monster Truck Madness 1]]
    * [[MTM 2|Monster Truck Madness 2]]
    * [[Nocturne]]
-   * [[Nocturne 2]]
    * [[Terminal Velocity]]
    * [[The King of Fighters Collection]]
    * [[Samurai Shodown Anthology]]
