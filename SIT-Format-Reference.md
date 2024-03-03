@@ -106,6 +106,7 @@ Next block is an brief entry of how many Vehicle State Blocks are to follow:
 ... followed by `num_vehicles` Vehicle State Blocks.
 
 Next is the Ramps Block header specifying how many Ramp blocks follow. If there are no ramps, the block still exists and specifies zero:
+|Entry|Format|Description|
 |------|------|--------------|
 |`*** Ramps ***`
 |num_ramps|(int)|Number of Ramp Blocks to follow
