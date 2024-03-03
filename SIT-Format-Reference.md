@@ -128,14 +128,14 @@ Next is the Ramps Block header specifying how many Ramp blocks follow. If there 
 |p,q,r|
 |p,q,r|(float),(float),(float)
 
-...and then comes the Boxes header block. Again if no Boxes exist, the number specified is zero:
+...and then comes the Boxes Header Block. Again if no Boxes exist, the number specified is zero:
 
 |Entry|Format|Description|
 |------|------|--------------|
 |`*** Boxes ***`
 |num_boxes|(int)Number of Box Blocks to follow
 
-Each Box Block is formatted similarly to Ramp Blocks, with the addendum of  !type_flags, priority, SFX, and some unknonwn int pair:
+Each Box Block is formatted similarly to Ramp Blocks, with the addendum of  !type_flags, priority, SFX, and an unknown int pair:
 
 |Entry|Format|Description|
 |------|------|--------------|
@@ -161,7 +161,7 @@ Each Box Block is formatted similarly to Ramp Blocks, with the addendum of  !typ
 |unknown_wav|(string)|Path to .WAV file. Usually set to 'null.wav'
 |unknown1,unknown2|(int),(int)
 
-Next the Cylinders Header Block specifies the number of Cylinder Blocks which will follow. If there are no Cylinder blocks, the header specifies zero:
+Next the Cylinders Header Block specifies the number of Cylinder Blocks which will follow. If there are no Cylinder Blocks, the Header specifies zero:
 
 |Entry|Format|Description|
 |------|------|--------------|
@@ -169,15 +169,15 @@ Next the Cylinders Header Block specifies the number of Cylinder Blocks which wi
 
 [Cylinder Block Definition Pending]
 
-Next the Top Crush Header Block specifies the number of Top Crush Blocks which will follow. If there are no Top Crush blocks, the header specifies zero:
+Next the Top Crush Header Block specifies the number of Top Crush Blocks which will follow. If there are no Top Crush blocks, the Header specifies zero:
 
 |Entry|Format|Description|
 |------|------|--------------|
 |num_top_crush|(int)|Number of Top Crush blocks to follow
 
+A Top Crush Block is as follows:
 |Entry|Format|Description|
 |------|------|--------------|
-|A Top Crush Block is as follows:
 |*********************************************
 |ipos
 |pos_x,pos_y,pos_z|(float)(float)(float)
@@ -192,15 +192,11 @@ Next the Top Crush Header Block specifies the number of Top Crush Blocks which w
 |mass
 |mass|(float)
 |bvel
-|0.000000,0.000000,0.000000
-|p,q,r
-|0.000000,0.000000,0.000000
-|bvel
 |init_vel_x,init_vel_y,init_vel_z|(float),(float),(float)
 |p,q,r|
 |p,q,r|(float),(float),(float)
 
-Next the Course header block specifies the number of Course Blocks which will follow and their direction. If there are no Course blocks, the header specifies zero:
+Next the Course Header Block specifies the number of Course Blocks which will follow and their direction. If there are no Course Blocks, the Header specifies zero:
 |Entry|Format|Description|
 |------|------|--------------|
 |clCount,course_direction|
