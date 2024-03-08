@@ -86,7 +86,7 @@ Track Description .TXT file
 |totalracetime,fastestLap,dragTimer
 |total_race_time,fastest_lap,drag_timer|(float),(float),(float)
 
-... next in the Vehicle State Block is a list of lap entry sub-blocks, each having 20 checkpoint times within it:
+... next in the Vehicle State Block is a list of 20 `Lap Time` sub-blocks, each having 20 `Checkpoint time` entries within it:
 
 |Entry|Format|Description|
 |------|------|--------------|
@@ -94,8 +94,6 @@ Track Description .TXT file
 |lap_time|(float)|
 |`*****Checkpoint times*****`|
 |checkpoint_time[n]|(float)|There are 20 of these entries within this one sub-block, title not repeated
-
-...there are 20 of these lap entry sub-blocks, titles included, after which ends this Vehicle State Block.
 
 Next block is an brief entry of how many Vehicle State Blocks are to follow:
 |Entry|Format|Description|
