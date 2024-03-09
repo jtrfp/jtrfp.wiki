@@ -163,6 +163,7 @@ Next the Cylinders Header Block specifies the number of Cylinder Blocks which wi
 
 |Entry|Format|Description|
 |------|------|--------------|
+|'*** Cylinders ***'
 |num_cylinders|(int)|Number of Cylinder blocks to follow
 
 [Cylinder Block Definition Pending]
@@ -171,9 +172,10 @@ Next the Top Crush Header Block specifies the number of Top Crush Blocks which w
 
 |Entry|Format|Description|
 |------|------|--------------|
+|'*** Top Crush ***'
 |num_top_crush|(int)|Number of Top Crush blocks to follow
 
-A Top Crush Block is as follows:
+A Top Crush Block is formatted as follows:
 |Entry|Format|Description|
 |------|------|--------------|
 |*********************************************
