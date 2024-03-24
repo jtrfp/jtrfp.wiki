@@ -15,7 +15,7 @@ The header block is formatted as follows:
 |race_track_name               |(string)
 |Race Track Locale
 |race_track_locale             |(string)
-|Track Longitude, Latitude
+|Track Longtitude, Latitude||Misspelled "Longitude" is consistent between SIT files
 |track_lon,track_lat           |(int),(int)
 |Track Logo .BMP file
 |track_logo.bmp                |(string)
@@ -32,7 +32,7 @@ Track Description .TXT file
 |@Redbook Audio Track
 |redbook_audio_track           |(int)| The audio-CD (redbook) track number to use as background music if available
 |viewmode,spotd,spotp,spoth,zoom
-|viewmode,spotd,spotp,spoth,zoom|(int),(int),(int),(int)
+|viewmode,spotd,spotp,spoth,zoom|(int),(int),(int),(int)|spotd,spotp,spoth are missing from MTM1 HILLCLIM.BIN
 |$racetime, raceStartTime, dragDebugTimer
 |race_time, race_start_time, drag_debug_timer |(float),(float),(float)
 |controlflag, autoShift, autoStage, bothStaged, bothStagedPrev
@@ -79,8 +79,8 @@ Track Description .TXT file
 |autopilot_follow_course|(boolean)
 |$heliTimer,heliTheta,heliPhi,heliPsi
 |helicopter_timer,helicopter_theta,helicopter_phi,helicopter_psi|(float),(float),(float),(float)|Helicopter timer and heading
-|heliPos
-|heli_pos_x, heli_pos_y, heli_pos_z|(float)(float)(float)|Helicopter position
+|heliPos|
+|heli_pos_x, heli_pos_y, heli_pos_z|(float)(float)(float)|Helicopter position. Entries after this row in the "Your Truck" block are missing from MTM1 HILLCLIM.SIT
 |^segments,laps,staged,bonusLaps,finishedRace,nextcheckpoint
 |num_segs,num_laps,num_staged,num_bonus_laps,race_finished,next_check_point|(int),(int),(int)?,(int)?,(boolean)
 |totalracetime,fastestLap,dragTimer
@@ -142,8 +142,10 @@ Each Box Block is formatted similarly to Ramp Blocks, with the addendum of  !typ
 |init_pos_x,init_pos_y,init_pos_z|(float),(float),(float)
 |theta,phi,psi|
 |init_theta,init_phi,init_psi|(float),(float),(float)
-|model|
+|model||Mutually exclusive with "length,width,height" entry below.
 |model_bin|(string)
+|length,width,height||Mutually exclusive with "model" entry above.
+|len,width,height||(float),(float),(float)
 |mass|
 |mass|(float)
 |bvel
@@ -185,10 +187,14 @@ A Top Crush Block is formatted as follows:
 |pos2_x,pos2_y,pos2_z|(float)(float)(float)
 |theta,phi,psi
 |theta,phi,psi|(float)(float)(float)
-|modelName
-|wrec_bin|(string)|.BIN path for crushable model
+|modelName||
+|wrec_bin|(string)|.BIN path for crushable model|Mutually exclusive with "length,width,height" and "length2,width2,height2" below.
 |cabModelName
 |wrec2_bin|(string)|.BIN path for crushable cab model
+|length,width,height||
+|len,width,height|(float),(float),(float)|Mutually exclusive with "modelName" and "cabModelName" above.
+|length2,width2,height2||
+|len2,width2,height2|(float),(float),(float)|Mutually exclusive with "modelName" and "cabModelName" above.
 |mass
 |mass|(float)
 |bvel
