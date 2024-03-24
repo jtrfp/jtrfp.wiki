@@ -11,5 +11,4 @@ Simply copy all files from the CD to your hard drive and run _hellbend.exe_. You
 Hellbender uses the [[POD1 file format|Pod 1 Format Reference]] to store its data.
 
 ## More info
-
- * [http://en.wikipedia.org/wiki/Hellbender_(computer_game)]
+[Wikipedia article](http://en.wikipedia.org/wiki/Hellbender_(computer_game))
