@@ -16,7 +16,7 @@ The header block is formatted as follows:
 |Race Track Locale
 |race_track_locale             |(string)
 |Track Longtitude, Latitude||Misspelled "Longitude" is consistent between SIT files
-|track_lon,track_lat           |(int),(int)
+|track_lon,track_lat           |(int),(int)|These numbers don't seem to correlate with reality.
 |Track Logo .BMP file
 |track_logo.bmp                |(string)
 |Track Map .BMP file
@@ -28,7 +28,7 @@ Track Announcer .AVI file
 Track Description .TXT file
 |track_description.txt         |(string)
 |Track Race Type
-|track_race_type               |(int)
+|track_race_type               |(int)|0=Hill Climb, 1=Drag, 2=Race, 3=Rally, 4=Rumble
 |@Redbook Audio Track
 |redbook_audio_track           |(int)| The audio-CD (redbook) track number to use as background music if available
 |viewmode,spotd,spotp,spoth,zoom
@@ -161,7 +161,7 @@ Each Box Block is formatted similarly to Ramp Blocks, with the addendum of  !typ
 |unknown_wav|(string)|Path to .WAV file. Usually set to 'null.wav'
 |unknown1,unknown2|(int),(int)
 
-Next the Cylinders Header Block specifies the number of Cylinder Blocks which will follow. If there are no Cylinder Blocks, the Header specifies zero:
+Next the Cylinders Header Block specifies the number of Cylinder Blocks which will follow. If there are no Cylinder Blocks, the Header specifies zero. In MTM1, the number of specified Cylinders is always zero:
 
 |Entry|Format|Description|
 |------|------|--------------|
