@@ -108,7 +108,7 @@ If you encounter a new kind of block_id in a BIN file, your only option is to br
 
 #### 3.5.1 Block 0x03 (MTM2 Vertex Normals)
 
-**The block starts with two integers of unknown use. Then it is followed by the normals as described below.**
+**The block starts with two integers: The first unknown (generally zero) and the second describing the number of vertex normals to follow. Then it is followed by the normals as described below.**
 
 Block_id 0x03 has so far only been encountered in MTM2 BINs. It is similar to the vertex coordinates at the beginning of the BIN file, and as far as I can recall, it always follows immediately after it. The block consists of three four-byte values for each vertex.
 
