@@ -10,6 +10,7 @@
    * [[FOG|FOG-Format-Reference-(REWiki)]]
    * [[DMO|DMO-Format-Reference-(REWiki)]]
    * [[EPD|Epd Format Reference]]
+   * [[GLT|GLT-Format-Reference]]
    * [[LTE|LTE-Format-Reference-(REWiki)]]
    * [[LVL|LVL-Format-Reference-(REWiki)]]
    * [[MAP|MAP-Format-Reference-(REWiki)]]
