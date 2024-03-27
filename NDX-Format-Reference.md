@@ -1,0 +1,1 @@
+NDX Files are human-readable ASCII-encoded files, line-terminated with 0D 0A. They specify the width (in pixels) of each font bitmap for the large characters used in the heads-up-display during gameplay of Terminal Velocity and Fury3 when picking up powerups or declaring major events. One integer per line.
