@@ -4,7 +4,7 @@ LOC files are human-readable ASCII-encoded files, line-terminated with 0D 0A, an
 |||
 |--|--|
 |TRI Message System|String Literal
-|num_blocks|(int)|Number of blocks
+|256|(int literal)|Unknown
 |LOC|String Literal
 
  Each block consists of a `@@TAG` line representing a known line of text in the game, optionally followed by a `@COMMENT` line used as notes to the designers, followed by a @@STRING line specifying the new line of text which which to replace it:
