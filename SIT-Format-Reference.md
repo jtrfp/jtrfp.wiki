@@ -53,8 +53,8 @@ Track Description .TXT file
 |*********************************************
 |truckFile
 |truck.trk|(string)|TRK file describing the general appearance and behavior of the vehicle
-|ipos||Probably stands for 'initial position'
-|init_pos_x,init_pos_y,init_pos_z|(float),(float),(float)
+|ipos||Object position
+|pos_x,pos_y,pos_z|(float),(float),(float)
 |bvel
 |init_vel_x,init_vel_y,init_vel_z|(float),(float),(float)
 |theta,phi,psi|
