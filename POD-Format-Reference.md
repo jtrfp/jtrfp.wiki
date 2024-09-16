@@ -31,7 +31,7 @@ EPD  : offset=sizeof(header)                 count=sizeof(file  )-offset
 POD1 : offset=sizeof(ident)                  count=sizeof(file  )-offset
 ```
 
-Standard main variable type sizes common to all POD file
+Standard main variable type sizes common to all POD files
 
 ```c++
 namespace tr
