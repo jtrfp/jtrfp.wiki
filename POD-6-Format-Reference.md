@@ -27,10 +27,9 @@ struct entry {
 };
 struct file {
      struct header header;
-     u8*           entry_data;
-     std::array<entry,header.file_count> entries;
-     std::array<c8,header.size_index>  path_data;
-     std::array<struct audit_trail,header.audit_file_count> audit_trail; 
+     u8*           contents;
+     struct entry  entries[header.file_count];
+     c8            path_data[header.size_index];
 };
 };
 ```
