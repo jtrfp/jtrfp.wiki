@@ -42,5 +42,12 @@ struct entry {
 	i32 timestamp;
 	u32 checksum;
 };
+struct file {
+        struct hdr header;
+        struct entry entries[header.file_count];
+        u8*    entry_data;
+        c8*    path_data;
+        struct audit_entry audit_trail[header.audit_file_count];
+};
 };
 ```
