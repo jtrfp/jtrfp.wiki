@@ -56,7 +56,13 @@ using str_256 = chr<256>;
 using str_264 = chr<264>;
 using cmt     = str_80;
 using cmt_epd = str_256;
-  
+
+size_t pod_strlen_min(size_t len)
+{
+        std::array<size_t, 9> str_sze = { 4, 32, 48, 64, 80, 96, 128, 256, 264 };
+        return std::upper_bound(str_sze.begin(), str_sze.end(), len);
+}
+
 c8* pod_ctime(const i32* t32) 
 { 
         time_t time = (time_t)*t32; 
