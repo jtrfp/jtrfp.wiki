@@ -31,22 +31,6 @@ struct entry {
     i32 timestamp;
     u32 checksum;
 };
-enum audit_action : num { 
-    add = 0,  /*   0 / new */
-    rem = 1,  /* old /   0 */
-    chg = 2,  /* old / new */
-    sze = 3,
-};
-struct audit_entry {
-   str_32   user;
-   i32      timestamp;
-   u32      action;
-   str_256  path;
-   i32      old_timestamp;
-   u32      old_size;
-   i32      new_timestamp;
-   u32      new_size;
-};
 struct file {
     struct hdr header;
     struct entry entries[header.file_count];
