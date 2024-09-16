@@ -59,4 +59,5 @@ struct audit_entry {
 	i32 new_timestamp;
 	u32 new_size;
 };
+};
 ```
