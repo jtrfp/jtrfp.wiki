@@ -49,10 +49,10 @@ struct audit_entry {
 };
 struct file {
     struct hdr header;
-    std::array<struct entry, header.file_count> entries;
+    struct entry entries[header.file_count];
     c8* path_data;
     u8* entry_data;
-    std::array<struct audit_entry, header.audit_file_count> audit_trail;
+    struct audit_entry audit_trail[header.audit_file_count];
 };
 };
 ```
