@@ -63,15 +63,6 @@ size_t pod_strlen_min(size_t len)
         return std::upper_bound(str_sze.begin(), str_sze.end(), len);
 }
 
-c8* pod_ctime(const i32* t32) 
-{ 
-        time_t time = (time_t)*t32; 
- 
-        c8* str = ctime(&time); 
-        str[strcspn(str, "\n")] = '\0'; 
- 
-        return  str; 
-}
 enum audit_action : u32
 {
 	add = 0,
@@ -89,6 +80,17 @@ struct audit_entry {
 	i32 new_timestamp;
 	u32 new_size;
 };
+
+c8* pod_ctime(const i32* t32) 
+{ 
+        time_t time = (time_t)*t32; 
+ 
+        c8* str = ctime(&time); 
+        str[strcspn(str, "\n")] = '\0'; 
+ 
+        return  str; 
+}
+
 };
 ```
 ## Status
