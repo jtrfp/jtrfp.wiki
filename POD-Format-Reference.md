@@ -29,8 +29,7 @@ POD4 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(header)-offset=280+80
 POD5 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(header)-offset=280+80
 EPD  : offset=sizeof(header)                 count=sizeof(file  )-offset
 POD6 : offset=sizeof(header)                 count=sizeof(file  )-offset
-/* none existent checksum proposal */
-POD1 : offset=sizeof(ident)                  count=sizeof(file  )-offset
+POD1 : offset=sizeof(header)=4+80            count=sizeof(file  )-offset
 ```
 
 Standard main variable type sizes common to all POD files
