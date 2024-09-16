@@ -38,6 +38,9 @@ namespace tr
 {
 using u32 = uint32_t;
 using i32 = int32_t;
+using c8  = char;
+using u8  = uint8_t;
+using i8  = int8_t;
 
 template<size_t size>
 using chr = std::array<char, size>;
@@ -54,11 +57,11 @@ using str_264 = chr<264>;
 using cmt     = str_80;
 using cmt_epd = str_256;
   
-char* pod_ctime(const i32* t32) 
+c8* pod_ctime(const i32* t32) 
 { 
         time_t time = (time_t)*t32; 
  
-        char* str = ctime(&time); 
+        c8* str = ctime(&time); 
         str[strcspn(str, "\n")] = '\0'; 
  
         return  str; 
