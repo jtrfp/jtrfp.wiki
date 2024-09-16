@@ -42,22 +42,5 @@ struct entry {
 	i32 timestamp;
 	u32 checksum;
 };
-enum audit_action : u32
-{
-	add = 0,
-	rem = 1,
-	chg = 2,
-	sze = 3,
-};
-struct audit_entry {
-	str_32 user;
-	u32 timestamp;
-	u32 action;
-	str_256 path;
-	i32 old_timestamp;
-	u32 old_size;
-	i32 new_timestamp;
-	u32 new_size;
-};
 };
 ```
