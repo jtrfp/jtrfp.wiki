@@ -36,9 +36,9 @@ Standard main variable type sizes common to all POD files
 ```c++
 namespace tr
 {
-using number        = uint32_t;
-using signed_number = int32_t;
-using time          = signed_number;
+using num  = uint32_t;
+using snum = int32_t;
+using tme  = signed_number;
 
 template<size_t size>
 using chr = std::array<char, size>;
