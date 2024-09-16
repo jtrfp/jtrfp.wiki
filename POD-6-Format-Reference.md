@@ -32,5 +32,5 @@ struct file {
      std::array<c8,header.size_index>  path_data;
      std::array<struct audit_trail,header.audit_file_count> audit_trail; 
 };
-
+};
 ```
