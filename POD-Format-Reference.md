@@ -21,8 +21,8 @@ xor_in  : 0xFFFFFFFF
 xor_out : 0
 ```
 POD file format variants different checksum ranges
-```c
 
+```c
 POD2 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(file  )-offset
 POD3 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(header)-offset
 POD6 : offset=sizeof(header)                 count=sizeof(file  )-offset
@@ -32,8 +32,6 @@ POD1 : offset=sizeof(ident)                  count=sizeof(file  )-offset
 ```
 
 Standard main variable type sizes common to all POD file
-
-```
 
 ```c++
 namespace tr
