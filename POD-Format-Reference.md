@@ -36,9 +36,8 @@ Standard main variable type sizes common to all POD files
 ```c++
 namespace tr
 {
-using num  = uint32_t;
-using snum = int32_t;
-using tme  = signed_number;
+using u32 = uint32_t;
+using i32 = int32_t;
 
 template<size_t size>
 using chr = std::array<char, size>;
@@ -55,7 +54,7 @@ using str_264 = chr<264>;
 using cmt     = str_80;
 using cmt_epd = str_256;
   
-char* pod_ctime(const int32_t* t32) 
+char* pod_ctime(const i32* t32) 
 { 
         time_t time = (time_t)*t32; 
  
