@@ -72,6 +72,23 @@ c8* pod_ctime(const i32* t32)
  
         return  str; 
 }
+enum audit_action : u32
+{
+	add = 0,
+	rem = 1,
+	chg = 2,
+	sze = 3,
+};
+struct audit_entry {
+	str_32 user;
+	u32 timestamp;
+	enum audit_action action;
+	str_256 path;
+	i32 old_timestamp;
+	u32 old_size;
+	i32 new_timestamp;
+	u32 new_size;
+};
 };
 ```
 ## Status
