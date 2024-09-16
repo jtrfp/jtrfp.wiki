@@ -27,13 +27,13 @@ struct hdr {
 struct entry {
     num path_offset; /* relative to end of file->entries */
     num size;
-    num offset; /* relative to start of file */
+    num offset;      /* relative to start of file */
     num timestamp;
     num checksum;
 };
 enum audit_action : num { 
-    add = 0, /*   0 / new */
-    rem = 1, /* old /   0 */
+    add = 0,  /*   0 / new */
+    rem = 1,  /* old /   0 */
     chg = 2,  /* old / new */
     sze = 3,
 };
