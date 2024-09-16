@@ -12,7 +12,7 @@ There are various versions of the POD files. They are are not compatible with ea
   * file starts with *dxte* see [[EPD |Epd-Format-Reference]]
 
 
-Algorithms used are CRC-32/MPEG2 or CRC-CCITT32 and ZIP deflate.
+Algorithms used are CRC-32/MPEG-2 or CRC-CCITT32 and ZIP deflate.
 ```sh
 poly    : 0x04C11DB7
 ref_in  : false
