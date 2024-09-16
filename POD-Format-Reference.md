@@ -68,20 +68,6 @@ char* pod_ctime(const int32_t* t32)
 ```
 ## Status
 
-[[POD1|Pod-1-Format-Reference]] format already well known and documented
-
-[[POD2|Pod-2-Format-Reference]] format completely analyzed and structure documented in C pseudo code
-
-[[POD3|Pod-3-Format-Reference]] format doc is missing two pod_number_t fields 
-
-[[POD4|Pod-4-Format-Reference]] format doc is missing two pod_number_t fields
-
-[[POD5|Pod-5-Format-Reference]] format doc is missing two pod_number_t fields
-
-[[POD6|Pod-6-Format-Reference]] format doc is missing two pod_number_t fields
-
-[[EPD|Epd-Format-Reference]] format already well known and documented
-
 **TODO**
 
 Identify the missing fields in POD3-6 header
