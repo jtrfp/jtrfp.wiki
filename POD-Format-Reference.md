@@ -84,4 +84,4 @@ char* pod_ctime(const int32_t* t32)
 
 **TODO**
 
-Identify the missing two pod_number_t fields in POD3-6 header
+Identify the missing fields in POD3-6 header
