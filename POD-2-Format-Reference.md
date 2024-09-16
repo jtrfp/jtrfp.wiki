@@ -19,17 +19,17 @@ See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtr
 namespace tr::pod2 {
 struct hdr {
     str_4 ident; /* always POD2 */
-    num checksum;
+    u32 checksum;
     cmt comment;
-    num file_count;
-    num audit_file_count;
+    u32 file_count;
+    u32 audit_file_count;
 };
 struct entry {
-    num path_offset; /* relative to end of file->entries */
-    num size;
-    num offset;      /* relative to start of file */
-    num timestamp;
-    num checksum;
+    u32 path_offset; /* relative to end of file->entries */
+    u32 size;
+    u32 offset;      /* relative to start of file */
+    i32 timestamp;
+    u32 checksum;
 };
 enum audit_action : num { 
     add = 0,  /*   0 / new */
@@ -39,19 +39,19 @@ enum audit_action : num {
 };
 struct audit_entry {
    str_32   user;
-   tme      timestamp;
-   num      action;
+   i32      timestamp;
+   u32      action;
    str_256  path;
-   tme      old_timestamp;
-   num      old_size;
-   tme      new_timestamp;
-   tme      new_size;
+   i32      old_timestamp;
+   u32      old_size;
+   i32      new_timestamp;
+   u32      new_size;
 };
 struct file {
     struct hdr header;
     std::array<struct entry, header.file_count> entries;
-    char* path_data;
-    byte* entry_data;
+    c8* path_data;
+    u8* entry_data;
     std::array<struct audit_entry, header.audit_file_count> audit_trail;
 };
 };
