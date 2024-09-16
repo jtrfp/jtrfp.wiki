@@ -24,9 +24,11 @@ POD file format variants different checksum ranges
 
 ```c
 POD2 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(file  )-offset
-POD3 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(header)-offset
-POD6 : offset=sizeof(header)                 count=sizeof(file  )-offset
+POD3 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(header)-offset=280
+POD4 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(header)-offset=280+80
+POD5 : offset=sizeof(ident)+sizeof(checksum) count=sizeof(header)-offset=280+80
 EPD  : offset=sizeof(header)                 count=sizeof(file  )-offset
+POD6 : offset=sizeof(header)                 count=sizeof(file  )-offset
 /* none existent checksum proposal */
 POD1 : offset=sizeof(ident)                  count=sizeof(file  )-offset
 ```
