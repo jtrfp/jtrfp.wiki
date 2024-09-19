@@ -20,20 +20,18 @@ struct header
 	str_4 ident;
 	u32 checksum;
 	cmt comment; 
-	u32 file_count;
-	u32 audit_file_count;
+	u32 entry_count;
+	u32 audit_count;
 	u32 revision;
 	u32 priority;
 	cmt author;
 	cmt copyright;
-	u32 index_offset; /* 0x108 */
-	u32 pad10c;       /* 0x10c */
-	u32 size_index;   /* 0x110 */
-	u32 neutral_element;  /* 0x00000000 */ /* 0x114 */
-	u32 inverse_element;  /* 0xFFFFFFFF */ /* 0x118 */
-	u32 pad11c; /* 0xFFFFFFFF 0xD4009345 0x64B5C42D 0xA1FE0F74 */
-	u32 pad120; /* 0x120 */
-	u32 pad124; /* 0x124 */
+	u32 entry_offset;
+	u32 pad10c;
+	u32 audit_offset;
+	u32 neutral_element;  /* 0x00000000 - probably xor_out */
+	u32 inverse_element;  /* 0xFFFFFFFF - probably initial */
+	u32 pad11c;           /* 0xFFFFFFFF 0xD4009345 0x64B5C42D 0xA1FE0F74 */
 };
 struct entry {
         u32 path_offset;
@@ -44,10 +42,10 @@ struct entry {
 };
 struct file {
         struct hdr header;
-        struct entry entries[header.file_count];
+        struct entry entries[header.entry_count];
         u8*    entry_data;
         c8*    path_data;
-        struct audit_entry audit_trail[header.audit_file_count];
+        struct audit_entry audit_entries[header.audit_count];
 };
 };
 ```
