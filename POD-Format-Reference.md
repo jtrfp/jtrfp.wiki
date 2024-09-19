@@ -37,31 +37,23 @@ Standard main variable type sizes common to all POD files
 ```c
 namespace tr
 {
+using u64 = uint64_t;
+using i64 = int64_t;
+using s64 = signed int64_t;
 using u32 = uint32_t;
 using i32 = int32_t;
 using c8  = char;
 using u8  = uint8_t;
 using i8  = int8_t;
+using t32 = i32;
+using t64 = i64;
 
-template<size_t size>
-using chr = std::array<char, size>;
-
-using str_4   = chr<  4>;
-using str_32  = chr< 32>;
-using str_48  = chr< 48>;
-using str_64  = chr< 64>;
-using str_80  = chr< 80>;
-using str_96  = chr< 96>;
-using str_128 = chr<128>;
-using str_256 = chr<256>;
-using str_264 = chr<264>;
-using cmt     = str_80;
-using cmt_epd = str_256;
-
-size_t pod_strlen_min(size_t len)
+u32 ceil(u32 len)
 {
-        std::array<size_t, 9> str_sze = { 4, 32, 48, 64, 80, 96, 128, 256, 264 };
-        return std::upper_bound(str_sze.begin(), str_sze.end(), len);
+        static const std::array<u32,12> sizes = { 4, 8, 12, 16, 32, 48, 64, 80, 96, 128, 256, 264 };
+        size::const_iterator dst = sizes.begin();
+        while(size > *dst++);
+        return *dst;
 }
 
 enum audit_action : u32
