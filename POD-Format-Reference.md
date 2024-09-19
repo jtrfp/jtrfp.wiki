@@ -30,7 +30,7 @@ EPD  : offset=sizeof(header)                 count=sizeof(file  )-offset
 POD6 : offset=sizeof(header)                 count=sizeof(file  )-offset
 POD1 : offset=sizeof(header)=4+80            count=sizeof(file  )-offset
 ```
-Audit types
+Audit log types
 ```cpp
 namespace tr::pod::audit
 {
