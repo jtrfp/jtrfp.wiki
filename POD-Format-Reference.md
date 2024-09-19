@@ -17,7 +17,7 @@ namespace tr::pod::string
          last = 8,
      };
 
-     const std::pair<const char*, const char*> ident[last] =
+     const std::pair<const c8*, const c8*> ident[last] =
      {
           {"NONE", "\0NONE"},
           {"POD1", "\0POD1"},
@@ -29,7 +29,7 @@ namespace tr::pod::string
           {"EPD" , "dtxe\0"}
       };
 
-      enum version verify(const c8<4> magic)
+      enum version verify(const c8 magic[4])
       {
            for(int i = pod2; i < last; i++)
                 if(strncmp(ident[i].second, &magic[0], 4) == 0)
