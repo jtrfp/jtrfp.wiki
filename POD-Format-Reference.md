@@ -55,7 +55,7 @@ namespace string
 u32 ceil(u32 len)
 {
         static const std::array<u32,12> sizes = { 4, 8, 12, 16, 32, 48, 64, 80, 96, 128, 256, 264 };
-        size::const_iterator dst = sizes.begin();
+        sizes::const_iterator dst = sizes.begin();
         while(size > *dst++);
         return *dst;
 }
