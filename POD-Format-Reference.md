@@ -33,7 +33,7 @@ namespace tr::pod
            for(int i = pod2; i < last; i++)
                 if(strncmp(ident[i].second, &magic[0], 4) == 0)
                     return (enum version)i;
-                        return pod1;
+           return pod1;
       }
 };
 ```
