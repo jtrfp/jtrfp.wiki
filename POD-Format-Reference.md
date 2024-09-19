@@ -2,6 +2,7 @@
 
 ```cpp
 namespace tr::pod
+{
                         enum version
                         {
                                 none = 0,
