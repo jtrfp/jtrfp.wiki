@@ -97,7 +97,7 @@ c8* ctime(const t32* time)
 }
 };
 ```
-standard integral types
+Integral types
 ```cpp
 using u64 = uint64_t;
 using i64 = int64_t;
