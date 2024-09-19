@@ -34,7 +34,7 @@ POD1 : offset=sizeof(header)=4+80            count=sizeof(file  )-offset
 
 Standard main variable type sizes common to all POD files
 
-```c
+```cpp
 namespace tr
 {
 using u64 = uint64_t;
@@ -64,7 +64,7 @@ c8* ctime(const t32* time)
         dst[strcspn(dst, "\n")] = '\0';
         return dst; 
 }
-}
+};
 namespace audit
 {
 enum action : u32
