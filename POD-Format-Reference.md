@@ -2,7 +2,7 @@
 
 POD file format versions
 ```cpp
-namespace tr::pod::string
+namespace tr::pod
 {
     enum version
     {
