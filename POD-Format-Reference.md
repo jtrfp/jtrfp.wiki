@@ -55,33 +55,32 @@ u32 ceil(u32 len)
         while(size > *dst++);
         return *dst;
 }
-
-enum audit_action : u32
+namespace audit
+{
+enum action : u32
 {
 	add = 0,
 	rem = 1,
 	chg = 2,
-	sze = 3,
 };
-struct audit_entry {
-	str_32 user;
+struct entry {
+	c8  user[32];
 	u32 timestamp;
-	enum audit_action action;
-	str_256 path;
+	enum action action;
+	c8  path[256];
 	i32 old_timestamp;
 	u32 old_size;
 	i32 new_timestamp;
 	u32 new_size;
 };
+};
 
-c8* pod_ctime(const i32* t32) 
+c8* pod_ctime(const t32* time) 
 { 
-        time_t time = (time_t)*t32; 
- 
-        c8* str = ctime(&time); 
-        str[strcspn(str, "\n")] = '\0'; 
- 
-        return  str; 
+        time_t t = (time_t)*time; 
+        c8* dst = std::ctime(&t); 
+        dst[strcspn(dst, "\n")] = '\0';
+        return dst; 
 }
 };
 ```
