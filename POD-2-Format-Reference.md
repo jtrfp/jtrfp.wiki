@@ -18,25 +18,25 @@ See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtr
 ```c
 namespace tr::pod2 {
 struct hdr {
-    str_4 ident; /* always POD2 */
+    c8 ident[4]; /* always POD2 */
     u32 checksum;
-    cmt comment;
-    u32 file_count;
-    u32 audit_file_count;
+    c8  comment[80];
+    u32 entry_count;
+    u32 audit_count;
 };
 struct entry {
     u32 path_offset; /* relative to end of file->entries */
     u32 size;
     u32 offset;      /* relative to start of file */
-    i32 timestamp;
+    t32 timestamp;
     u32 checksum;
 };
 struct file {
     struct hdr header;
-    struct entry entries[header.file_count];
+    struct entry entries[header.entry_count];
     c8* path_data;
     u8* entry_data;
-    struct audit_entry audit_trail[header.audit_file_count];
+    struct audit_entry audit_entries[header.audit_count];
 };
 };
 ```
