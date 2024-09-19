@@ -48,6 +48,8 @@ using i8  = int8_t;
 using t32 = i32;
 using t64 = i64;
 
+namespace pod
+{
 namespace string
 {
 u32 ceil(u32 len)
@@ -84,7 +86,7 @@ struct entry {
 	u32 new_size;
 };
 };
-
+};
 };
 ```
 ## Status
