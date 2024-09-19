@@ -48,12 +48,22 @@ using i8  = int8_t;
 using t32 = i32;
 using t64 = i64;
 
+namespace string
+{
 u32 ceil(u32 len)
 {
         static const std::array<u32,12> sizes = { 4, 8, 12, 16, 32, 48, 64, 80, 96, 128, 256, 264 };
         size::const_iterator dst = sizes.begin();
         while(size > *dst++);
         return *dst;
+}
+c8* ctime(const t32* time) 
+{ 
+        time_t t = (time_t)*time; 
+        c8* dst = std::ctime(&t); 
+        dst[strcspn(dst, "\n")] = '\0';
+        return dst; 
+}
 }
 namespace audit
 {
@@ -75,13 +85,6 @@ struct entry {
 };
 };
 
-c8* pod_ctime(const t32* time) 
-{ 
-        time_t t = (time_t)*time; 
-        c8* dst = std::ctime(&t); 
-        dst[strcspn(dst, "\n")] = '\0';
-        return dst; 
-}
 };
 ```
 ## Status
