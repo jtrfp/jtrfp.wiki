@@ -62,9 +62,11 @@ using i64 = int64_t;
 using s64 = signed int64_t;
 using u32 = uint32_t;
 using i32 = int32_t;
+using s32 = signed int32_t;
 using c8  = char;
 using u8  = uint8_t;
 using i8  = int8_t;
+using s8  = signed int8_t;
 using t32 = i32;
 using t64 = i64;
 
