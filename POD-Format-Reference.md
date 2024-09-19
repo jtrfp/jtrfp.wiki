@@ -55,24 +55,7 @@ struct entry
 ```
 String manipulation
 ```cpp
-namespace tr
-{
-using u64 = uint64_t;
-using i64 = int64_t;
-using s64 = signed int64_t;
-using u32 = uint32_t;
-using i32 = int32_t;
-using s32 = signed int32_t;
-using c8  = char;
-using u8  = uint8_t;
-using i8  = int8_t;
-using s8  = signed int8_t;
-using t32 = i32;
-using t64 = i64;
-
-namespace pod
-{
-namespace string
+namespace tr::pod::string
 {
 u32 ceil(u32 len)
 {
@@ -113,10 +96,22 @@ c8* ctime(const t32* time)
         return dst; 
 }
 };
-};
-};
 ```
-
+standard integral types
+```cpp
+using u64 = uint64_t;
+using i64 = int64_t;
+using s64 = signed int64_t;
+using u32 = uint32_t;
+using i32 = int32_t;
+using s32 = signed int32_t;
+using c8  = char;
+using u8  = uint8_t;
+using i8  = int8_t;
+using s8  = signed int8_t;
+using t32 = i32;
+using t64 = i64;
+```
 ## Status
 
 **TODO**
