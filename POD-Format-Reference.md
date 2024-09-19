@@ -32,7 +32,7 @@ POD6 : offset=sizeof(header)                 count=sizeof(file  )-offset
 POD1 : offset=sizeof(header)=4+80            count=sizeof(file  )-offset
 ```
 
-Utility types/functions common to all POD variants
+String manipulation
 
 ```cpp
 namespace tr
