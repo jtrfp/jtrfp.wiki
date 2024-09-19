@@ -17,21 +17,21 @@ See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtr
 namespace tr::pod3 {
 struct header
 {
-	str_4 ident;
+	c8  ident[4];
 	u32 checksum;
-	cmt comment; 
+	c8  comment[80]; 
 	u32 entry_count;
 	u32 audit_count;
 	u32 revision;
 	u32 priority;
-	cmt author;
-	cmt copyright;
+	c8  author[80];
+	c8  copyright[80];
 	u32 entry_offset;
-	u32 pad10c;
+	u32 pad10c;           /* unknown not timestamp */
 	u32 audit_offset;
 	u32 neutral_element;  /* 0x00000000 - probably xor_out */
 	u32 inverse_element;  /* 0xFFFFFFFF - probably initial */
-	u32 pad11c;           /* 0xFFFFFFFF 0xD4009345 0x64B5C42D 0xA1FE0F74 */
+	u32 pad11c;           /* 0xFFFFFFFF 0xD4009345 0x64B5C42D 0xA1FE0F74 not timestamp */
 };
 struct entry {
         u32 path_offset;
