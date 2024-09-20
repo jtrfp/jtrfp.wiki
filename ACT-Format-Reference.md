@@ -1,5 +1,3 @@
-*All information here is to my best knowledge, is is not proven by any official reference manual by Microsoft or [[Terminal Reality]].*
-
 ACT files are files containing an indexed list of colors. The are used to color [[RAW files|RAW format reference]], which only contain color indexes instead of real colors. ACT stands for _Adobe Color Table_.
 
 ## Description
