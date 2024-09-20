@@ -1,5 +1,3 @@
-*All information here is to my best knowledge, is is not proven by any official reference manual by [[Terminal Reality]].*
-
 POD5 files are simple container files housing other files like textures or models. File extension is _pod_.
 
 ## Used in
