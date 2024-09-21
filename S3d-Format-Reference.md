@@ -1,0 +1,1 @@
+See [Nocturn Editor](https://www.moddb.com/downloads/nocturne-editor) `doc/filefmts.pdf` and plugins
