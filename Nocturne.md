@@ -5,7 +5,7 @@
 Nocturne uses the [[POD2 file format|Pod 2 Format Reference]] to store its data.
 
 Use [Nocturne Editor](https://www.moddb.com/downloads/nocturne-editor) to view
-and modify POD2 files and read the doc/filefmts.pdf along with the 3D modelling program plugins for [[S3D (Simple 3D)|S3d Format Reference]].
+and modify POD2 files and read the doc/filefmts.pdf along with the 3D modelling program plugins for [[S3D (Simple 3D)|S3D Format Reference]].
 
 It furthermore uses the following file formats within the POD files:
 
@@ -29,7 +29,7 @@ It furthermore uses the following file formats within the POD files:
  * MOV
  * RA0 ... RA5
  * [[RAW|Raw Format Reference]]
- * [[S3D|S3d Format Reference]]
+ * [[S3D|S3D Format Reference]]
  * SCR
  * SET
  * SFX
