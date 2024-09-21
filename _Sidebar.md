@@ -29,6 +29,7 @@
    * [[PUP|PUP-Format-Reference-(REWiki)]]
    * [[QKE|QKE-Format-Reference-(REWiki)]]
    * [[RAW|Raw Format Reference]]
+   * [[S3D|S3D Format Reference]]
    * [[SAV|SAV-Format-Reference-(REWiki)]]
    * [[SIT|Sit Format Reference]]
    * [[TDF|TDF-Format-Reference-(REWiki)]]
