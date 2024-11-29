@@ -18,7 +18,7 @@
    * [[MIX|MIX-Format-Reference-(REWiki)]]
    * [[MOD|MOD-Format-Reference]]
    * [[NDX|NDX-Format-Reference]]
-   * [POD](https://github.com/jopadan/termpod/wiki/POD-File-Format-Derivates)
+   * [POD (Daniel)](https://github.com/jopadan/termpod/wiki/POD-File-Format-Derivates)
    * [[POD1 (Pieper)|Unofficial Pod File Format]]
    * [[POD1 (Teitge)|POD 1 Format Reference]]
    * [POD1  (Daniel)](https://github.com/jopadan/termpod/wiki/Pod-1-Format-Reference)
