@@ -1,5 +1,3 @@
-#POD 1 Format Reference
-
 POD files are simple container files housing other files like textures or models. File extension is pod.
 Used in
 
