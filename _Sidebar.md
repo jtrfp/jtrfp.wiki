@@ -62,4 +62,5 @@
    * [[The King of Fighters Collection]]
    * [[Samurai Shodown Anthology]]
 * Tools
-  * [[Poddy]]
+   * [Poddy](https://github.com/Dummiesman/Poddy)
+   * [termpod](https://github.com/jopadan/termpod)
