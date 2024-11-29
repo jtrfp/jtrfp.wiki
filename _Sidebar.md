@@ -22,7 +22,7 @@
    * [[POD1 (Pieper)|Unofficial Pod File Format]]
    * [[POD1 (Teitge)|POD 1 Format Reference]]
    * [[POD2|Pod 2 Format Reference]]
-   * [[POD3|Pod 3 Format Reference]]
+   * [POD3](https://github.com/jopadan/termpod/wiki/Pod-3-Format-Reference)
    * [[POD4|Pod 4 Format Reference]]
    * [[POD5|Pod 5 Format Reference]]
    * [[POD6|Pod 6 Format Reference]]
