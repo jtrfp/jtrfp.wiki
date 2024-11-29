@@ -18,14 +18,15 @@
    * [[MIX|MIX-Format-Reference-(REWiki)]]
    * [[MOD|MOD-Format-Reference]]
    * [[NDX|NDX-Format-Reference]]
-   * [[POD|Pod Format Reference]]
+   * [POD](https://github.com/jopadan/termpod/wiki/Pod-Format-Reference)
    * [[POD1 (Pieper)|Unofficial Pod File Format]]
    * [[POD1 (Teitge)|POD 1 Format Reference]]
-   * [[POD2|Pod 2 Format Reference]]
+   * [POD1](https://github.com/jopadan/termpod/wiki/Pod-1-Format-Reference)
+   * [POD2](https://github.com/jopadan/termpod/wiki/Pod-2-Format-Reference)
    * [POD3](https://github.com/jopadan/termpod/wiki/Pod-3-Format-Reference)
-   * [[POD4|Pod 4 Format Reference]]
-   * [[POD5|Pod 5 Format Reference]]
-   * [[POD6|Pod 6 Format Reference]]
+   * [POD4](https://github.com/jopadan/termpod/wiki/Pod-4-Format-Reference)
+   * [POD5](https://github.com/jopadan/termpod/wiki/Pod-5-Format-Reference)
+   * [POD6](https://github.com/jopadan/termpod/wiki/Pod-6-Format-Reference)
    * [[PUP|PUP-Format-Reference-(REWiki)]]
    * [[QKE|QKE-Format-Reference-(REWiki)]]
    * [[RAW|Raw Format Reference]]
