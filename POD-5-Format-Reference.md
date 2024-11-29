@@ -1,9 +1,0 @@
-POD5 files are simple container files housing other files like textures or models. File extension is _pod_.
-
-## Used in
-
- * [[Ghostbusters]]
-
-## Description
-
-See [Git](https://github.com/jtrfp/jtrfp/blob/master/src/main/java/org/jtrfp/jtrfp/internal/pod/Pod5Loader.java) for details.
