@@ -3,7 +3,7 @@ These files are used in combination with TEX files. The CLRs specify one texture
 
 ===Amended by jTRFP===
 
-In later games such as Hellbender and Monster Truck Madness, CLR files use two bytes per terrain square. The first of the pair is a color index as before, and the second contains metadata for flipping and rotating:
+In later games such as Hellbender and Monster Truck Madness, CLR files use two bytes per terrain square. The first of the pair is a texture index as before, and the second contains metadata for flipping and rotating:
 
 
 * Bit 0 (LSB): flip on Z axis (seen as vertical on a top-down map)
